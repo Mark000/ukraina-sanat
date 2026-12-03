@@ -190,3 +190,19 @@ ol.steps { padding-left: 20px; } ol.steps li { margin: 4px 0; }
   .top nav button { padding: 8px 7px; font-size: 15px; }
   .grammar section { padding: 4px 12px 12px; }
 }
+
+/* Kertaus */
+.hw ol { margin: 6px 0 8px; padding-left: 20px; } .hw li { margin: 3px 0; }
+.rsets { display: grid; gap: 8px; margin-top: 12px; }
+.rset { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.rset .rt { font-weight: 600; }
+.rbtns { display: flex; gap: 6px; flex-wrap: wrap; }
+.rintro { margin-top: 0; }
+.rcard .tag { font-size: 12px; padding: 2px 8px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); }
+.rq { font-size: 21px; line-height: 1.4; margin: 6px 0 4px; overflow-wrap: anywhere; }
+.rq b { color: var(--accent); }
+.rq .muted { font-size: 15px; }
+.rex { margin-top: 10px; font-size: 15px; line-height: 1.5; }
+.rex.fi { font-size: 18px; padding: 10px 12px; background: var(--accent-soft); border-radius: 10px; }
+.glink { display: inline-block; margin-top: 4px; font-size: 14px; }
+@media (max-width: 560px) { .rbtns { width: 100%; } .rbtns .btn { flex: 1; } .rq { font-size: 19px; } }

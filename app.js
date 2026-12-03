@@ -8,7 +8,7 @@ const LS = { events: 'us.events.v1', settings: 'us.settings.v1' };
 const GIST_DESC = 'ukraina-sanat progress';
 const GIST_FILE = 'progress.json';
 const DAY = 86400000;
-const APP_VERSION = '2026-11-12c';
+const APP_VERSION = '2026-12-03a';
 const DIRS = { uf: 'Ukraina → suomi', fu: 'Suomi → ukraina' };
 const MODES = { card: 'Kortit', mc: 'Monivalinta', type: 'Kirjoitus' };
 
@@ -266,8 +266,167 @@ const dirsFor = d => d === 'mix' ? ['uf', 'fu'] : [d];
 /* ---------- Näkymät ---------- */
 let view = 'home';
 function go(v) { view = v; document.querySelectorAll('.top nav button').forEach(b => b.classList.toggle('active', b.dataset.go === v)); render(); window.scrollTo(0, 0); }
-document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { if (session && view === 'session' && !confirm('Lopetetaanko treeni?')) return; session = null; go(b.dataset.go); }));
-function render() { ({ home, stats, words: wordsView, grammar: grammarView, settings: settingsView, session: sessionView, summary }[view] || home)(); }
+document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { if (session && view === 'session' && !confirm('Lopetetaanko treeni?')) return; session = null; if (rv && !rv.done && rv.i > 0 && view === 'review' && !confirm('Lopetetaanko kertaus?')) return; rv = null; go(b.dataset.go); }));
+function render() { ({ home, stats, words: wordsView, grammar: grammarView, review: reviewView, settings: settingsView, session: sessionView, summary }[view] || home)(); }
+
+/* ---------- Kertaus (läksyjen harjoitukset, data/kertaus.json) ----------
+ * Tehtävätyypit: type (kirjoita muoto), mc (monivalinta), tr (käännä ääneen, arvioi itse),
+ * date (päivämäärä sanoin; muunnetaan type-tehtäväksi). Jokainen vastaus tallentuu tapahtumana
+ * w = "K:<osa>:<nro>", d = "kx", joten tulokset synkronoituvat Gistiin sanojen tapaan. */
+let REVIEW = null, rv = null;
+const ORD_NOM = ['перше', 'друге', 'третє', 'четверте', "п'яте", 'шосте', 'сьоме', 'восьме', "дев'яте", 'десяте', 'одинадцяте', 'дванадцяте', 'тринадцяте', 'чотирнадцяте', "п'ятнадцяте", 'шістнадцяте', 'сімнадцяте', 'вісімнадцяте', "дев'ятнадцяте", 'двадцяте'];
+const MONTHS_GEN = ['січня', 'лютого', 'березня', 'квітня', 'травня', 'червня', 'липня', 'серпня', 'вересня', 'жовтня', 'листопада', 'грудня'];
+const ordNom = n => n <= 20 ? ORD_NOM[n - 1] : n % 10 === 0 ? 'тридцяте' : (n < 30 ? 'двадцять ' : 'тридцять ') + ORD_NOM[n % 10 - 1];
+const ordGen = n => ordNom(n).replace(/третє$/, 'третього').replace(/е$/, 'ого');
+const dateWords = (dd, mm, f) => (f === 'gen' ? ordGen(dd) : ordNom(dd)) + ' ' + MONTHS_GEN[mm - 1];
+const rnorm = s => norm(String(s).replace(/́/g, ''));
+const pad2 = n => String(n).padStart(2, '0');
+
+function dateItem(q, dd, mm, f, label) {
+  const a = dateWords(dd, mm, f), last = a.split(' ').slice(-2, -1)[0];
+  const ex = f === 'gen'
+    ? `<i>Коли?</i> → genetiivi: <b>${a}</b>. Järjestysluku ${last === 'третього' ? 'третій → третього' : '-ий → -ого'}${a.split(' ').length > 2 ? ' (vain viimeinen osa taipuu)' : ''}, kuukausi genetiivissä.`
+    : `<i>Яке число?</i> → nominatiivi, neutri (число): <b>${a}</b>. Kuukausi genetiivissä.`;
+  return { t: 'type', q: `${q} <span class="muted">(${label || pad2(dd) + '.' + pad2(mm)})</span>`, a: [a], ex, tail: true };
+}
+function expandSet(s) {
+  if (s.gen === 'today') {
+    const t = new Date(), add = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+    const mAgo = new Date(t.getFullYear(), t.getMonth() - 1, Math.min(t.getDate(), new Date(t.getFullYear(), t.getMonth(), 0).getDate()));
+    return [['Яке сьогодні число?', t], ['Яке число було вчора?', add(t, -1)], ['Яке число буде завтра?', add(t, 1)],
+      ['Яке число було місяць тому?', mAgo], ['Яке число буде через 10 днів?', add(t, 10)]]
+      .map(([q, d]) => dateItem(q, d.getDate(), d.getMonth() + 1, 'nom', d.getDate() + '.' + (d.getMonth() + 1)));
+  }
+  return s.items.map(it => {
+    if (it.t !== 'date') return it;
+    const [dd, mm] = it.d.split('.').map(Number);
+    return dateItem(it.q, dd, mm, it.f);
+  });
+}
+const rvKey = (s, i) => `K:${s.id}:${i}`;
+function lastResults(s) {  // viimeisin vastaus kuhunkin tehtävään: true/false
+  const m = new Map(), pre = `K:${s.id}:`;
+  for (const e of events) if (e.d === 'kx' && e.w.startsWith(pre)) m.set(+e.w.slice(pre.length), e.g >= 2);
+  return m;
+}
+async function loadReview() {
+  if (REVIEW) return REVIEW;
+  REVIEW = await (await fetch('data/kertaus.json?v=' + APP_VERSION, { cache: 'no-cache' })).json();
+  try { for (const s of REVIEW.sets) for (const it of s.items || []) if (it.t === 'tr') await audioUrl(it.uk); } catch {}
+  return REVIEW;
+}
+async function reviewView() {
+  if (rv) return reviewSession();
+  if (!REVIEW) {
+    app.innerHTML = '<p class="muted center">Ladataan…</p>';
+    try { await loadReview(); } catch (e) { app.innerHTML = `<p class="center">Kertauksen lataus epäonnistui: ${esc(e.message)}</p>`; return; }
+  }
+  const R = REVIEW;
+  app.innerHTML = `<h1>Kertaus</h1>
+    <p class="muted">${esc(R.title)}. Jokainen osa vastaa yhtä läksyn kohtaa. Väärin menneet kysytään uudelleen osan lopussa, ja jokaisen vastauksen jälkeen näet, miksi muoto on tämä.</p>
+    <div class="panel hw"><b>Läksy</b><ol>${R.homework.map(h => `<li>${esc(h)}</li>`).join('')}</ol><p class="small muted" style="margin:0">${esc(R.source)}</p></div>
+    <div class="rsets">${R.sets.map((s, si) => {
+      const n = s.gen === 'today' ? 5 : s.items.length, last = lastResults(s);
+      const ok = [...last.values()].filter(Boolean).length, bad = [...last.values()].filter(x => !x).length;
+      return `<div class="rset"><div class="grow"><div class="rt">${esc(s.title)}</div><div class="small muted">${esc(s.src)} · ${n} tehtävää</div>
+        <div class="bar" style="margin-top:6px"><i class="c-strong" style="width:${pct(ok, n)}%" title="Viimeksi oikein: ${ok}"></i><i class="c-learn" style="width:${pct(bad, n)}%" title="Viimeksi väärin: ${bad}"></i></div>
+        <div class="small muted">${last.size ? `viimeksi oikein ${ok}/${n}${bad ? ` · väärin ${bad}` : ''}` : 'ei vielä tehty'}</div></div>
+        <div class="rbtns"><button class="btn primary" data-start="${si}">${last.size ? 'Uudestaan' : 'Aloita'}</button>${bad ? `<button class="btn" data-wrong="${si}">Vain väärät (${bad})</button>` : ''}</div></div>`;
+    }).join('')}</div>
+    <p class="small muted" style="margin-top:14px">${syncLine()}</p>`;
+  app.querySelectorAll('[data-start]').forEach(b => b.onclick = () => startReview(R.sets[+b.dataset.start], false));
+  app.querySelectorAll('[data-wrong]').forEach(b => b.onclick = () => startReview(R.sets[+b.dataset.wrong], true));
+}
+function startReview(s, onlyWrong) {
+  const items = expandSet(s), last = lastResults(s);
+  let idx = items.map((_, i) => i);
+  if (onlyWrong) idx = idx.filter(i => last.get(i) === false);
+  if (s.id !== 'tekst') shuffle(idx);  // teksti etenee järjestyksessä
+  rv = { s, items, queue: idx, i: 0, first: new Map(), retried: new Set(), done: false, answered: false };
+  reviewSession(); window.scrollTo(0, 0);
+}
+function rvAnswer(ok, given) {
+  const i = rv.queue[rv.i];
+  const e = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), t: Date.now(), w: rvKey(rv.s, i), d: 'kx', m: 'rev', g: ok ? 2 : 0 };
+  events.push(e); store.set(LS.events, events); pendingSync++; if (pendingSync >= 5) sync();
+  if (!rv.first.has(i)) rv.first.set(i, { ok, given });
+  if (!ok && !rv.retried.has(i)) { rv.retried.add(i); rv.queue.push(i); }
+  rv.answered = true;
+}
+function rvNext() { rv.i++; rv.answered = false; if (rv.i >= rv.queue.length) rv.done = true; reviewSession(); }
+function grammarLink(g) { return g ? `<a href="#" class="glink" data-g="${g}">Kielioppi: lue sääntö →</a>` : ''; }
+function reviewSession() {
+  const { s, items } = rv;
+  if (rv.done) return reviewSummary();
+  const i = rv.queue[rv.i], it = items[i], total = rv.queue.length, g = it.g || s.g;
+  const retry = rv.first.has(i) ? '<span class="tag">uusi yritys</span>' : '';
+  let body = '';
+  if (it.t === 'type') body = `<div class="rq">${it.q.replace(/\(([^)]+)\)/g, '(<b>$1</b>)')}</div>
+      <form class="typein" id="tf"><input id="ti" autocomplete="off" autocapitalize="off" spellcheck="false" lang="uk" placeholder="kirjoita ukrainaksi"><button class="btn primary">Tarkista</button></form>
+      <div id="fb"></div>`;
+  else if (it.t === 'mc') body = `<div class="rq">${esc(it.q)}</div><div class="choices">${it.o.map((o, k) => `<button data-k="${k}">${'абв'[k]}) ${esc(o)}<kbd>${k + 1}</kbd></button>`).join('')}</div><div id="fb"></div>`;
+  else body = `<div class="rq uk">${esc(it.uk)} <button class="speak" data-say="${esc(it.uk)}" aria-label="Kuuntele">🔊</button></div>
+      <p class="small muted">Käännä ääneen suomeksi, sitten katso.</p><button class="btn primary big" id="show">Näytä käännös</button><div id="fb"></div>`;
+  app.innerHTML = `<div class="row"><span class="grow small muted">${esc(s.title)} · ${Math.min(rv.i + 1, total)} / ${total}</span><button class="btn" id="quit">Lopeta</button></div>
+    <div class="progress"><i style="width:${pct(rv.i, total)}%"></i></div>
+    ${rv.i === 0 && s.intro ? `<div class="panel small rintro">${s.intro}</div>` : ''}
+    <div class="panel rcard">${retry}${body}</div>`;
+  app.querySelector('#quit').onclick = () => { rv = null; reviewView(); };
+  wireSpeak();
+  const fb = app.querySelector('#fb');
+  const nextBtn = () => { fb.insertAdjacentHTML('beforeend', `<button class="btn primary big" id="nx" style="margin-top:12px">Seuraava ↵</button>`); app.querySelector('#nx').onclick = rvNext; app.querySelector('#nx').focus(); wireGlinks(); };
+  if (it.t === 'type') {
+    const inp = app.querySelector('#ti'); inp.focus();
+    app.querySelector('#tf').onsubmit = ev => {
+      ev.preventDefault(); if (rv.answered) return rvNext();
+      const v = rnorm(inp.value); if (!v) return;
+      const ok = it.a.some(a => { const x = rnorm(a); return v === x || (it.tail && v.endsWith(' ' + x)); });
+      rvAnswer(ok, inp.value); inp.disabled = true; app.querySelector('#tf button').remove();
+      fb.innerHTML = `<div class="verdict ${ok ? 'ok' : 'ko'}">${ok ? '✓ Oikein' : `✗ Oikea vastaus: <b>${it.a.map(esc).join(' / ')}</b>`}</div>
+        <div class="rex">${it.ex || ''} ${grammarLink(g)}</div>`;
+      nextBtn();
+    };
+  } else if (it.t === 'mc') {
+    const bs = [...app.querySelectorAll('.choices button')];
+    const pick = k => {
+      if (rv.answered) return; const ok = k === it.a; rvAnswer(ok, it.o[k]);
+      bs.forEach((b, j) => { b.disabled = true; if (j === it.a) b.classList.add('right'); else if (j === k) b.classList.add('wrong'); });
+      fb.innerHTML = `<div class="verdict ${ok ? 'ok' : 'ko'}">${ok ? '✓ Oikein' : '✗ Väärin'}</div><div class="rex">${it.ex || ''} ${grammarLink(g)}</div>`;
+      nextBtn();
+    };
+    bs.forEach((b, k) => b.onclick = () => pick(k)); rv.pick = pick;
+  } else {
+    app.querySelector('#show').onclick = () => {
+      app.querySelector('#show').remove();
+      fb.innerHTML = `<div class="rex fi">${esc(it.fi)}</div><div class="grades" style="grid-template-columns:1fr 1fr"><button class="g0" id="no">En osannut</button><button class="g2" id="yes">Osasin</button></div>`;
+      const done = ok => { rvAnswer(ok); rvNext(); };
+      app.querySelector('#no').onclick = () => done(false); app.querySelector('#yes').onclick = () => done(true);
+    };
+  }
+}
+function wireGlinks() {
+  app.querySelectorAll('.glink').forEach(a => a.onclick = e => { e.preventDefault(); history.replaceState(null, '', '#' + a.dataset.g); rv = null; go('grammar'); });
+}
+function reviewSummary() {
+  const { s, items } = rv, first = [...rv.first.entries()], ok = first.filter(([, x]) => x.ok).length;
+  const wrong = first.filter(([, x]) => !x.ok);
+  const ans = it => it.t === 'type' ? it.a.join(' / ') : it.t === 'mc' ? it.o[it.a] : it.fi;
+  const q = it => it.t === 'tr' ? esc(it.uk) : it.t === 'mc' ? esc(it.q) : it.q;
+  app.innerHTML = `<h1>${esc(s.title)}: valmis</h1>
+    <div class="kpis"><div class="kpi"><b>${first.length}</b><span>tehtävää</span></div><div class="kpi"><b>${pct(ok, first.length)}%</b><span>oikein 1. yrityksellä</span></div>
+      <div class="kpi"><b>${wrong.length}</b><span>meni väärin</span></div><div class="kpi"><b>${rv.queue.length}</b><span>vastausta</span></div></div>
+    ${wrong.length ? `<h2>Nämä kannattaa katsoa vielä</h2><div class="panel"><table>${wrong.map(([i, x]) => `<tr><td>${q(items[i])}${x.given ? `<div class="small" style="color:var(--bad)">sinä: ${esc(x.given)}</div>` : ''}</td><td class="uk">${esc(ans(items[i]))}</td></tr>`).join('')}</table></div>` : '<p>Kaikki oikein ensimmäisellä yrityksellä. Hienoa!</p>'}
+    <div class="row" style="margin-top:16px"><button class="btn primary grow" id="again">Uudestaan</button><button class="btn grow" id="back">Kaikki osat</button></div>`;
+  app.querySelector('#again').onclick = () => startReview(s, false);
+  app.querySelector('#back').onclick = () => { rv = null; reviewView(); };
+  sync();
+}
+document.addEventListener('keydown', e => {
+  if (view !== 'review' || !rv || rv.done) return;
+  const it = rv.items[rv.queue[rv.i]];
+  if (rv.answered && e.key === 'Enter' && e.target.tagName !== 'BUTTON') { e.preventDefault(); rvNext(); }
+  else if (!rv.answered && it && it.t === 'mc' && '123'.includes(e.key) && rv.pick) rv.pick(+e.key - 1);
+});
 
 /* ---------- Kielioppi ---------- */
 let GRAMMAR = null;
@@ -493,7 +652,7 @@ function stats() {
   for (const w of WORDS) for (const d of ['uf', 'fu']) { const c = card(w, d); cnt[status(c)]++; if (c && c.n && c.due <= now) due++; }
   const days = new Set(events.map(e => dayKey(e.t)));
   let streak = 0; for (let t = now; days.has(dayKey(t)); t -= DAY) streak++;
-  const last7 = events.filter(e => e.t > now - 7 * DAY), acc7 = pct(last7.filter(e => e.g >= 1).length, last7.length);
+  const last7 = events.filter(e => e.t > now - 7 * DAY && e.d !== 'kx'), acc7 = pct(last7.filter(e => e.g >= 1).length, last7.length);
   const perDay = []; for (let i = 13; i >= 0; i--) { const k = dayKey(now - i * DAY); perDay.push({ k, n: events.filter(e => dayKey(e.t) === k).length }); }
   const maxN = Math.max(1, ...perDay.map(x => x.n));
   const byDir = d => { const es = events.filter(e => e.d === d); return `${pct(es.filter(e => e.g >= 1).length, es.length)}% (${es.length})`; };

@@ -35,6 +35,13 @@ def texts():
             ex = p[1].strip().replace("*", "")
             if ex not in seen:
                 seen.add(ex); out.append(ex)
+    kp = ROOT / "data/kertaus.json"  # kertauksen käännöslauseet
+    if kp.exists():
+        import json
+        for st in json.loads(kp.read_text())["sets"]:
+            for it in st.get("items", []):
+                if it.get("t") == "tr" and it["uk"] not in seen:
+                    seen.add(it["uk"]); out.append(it["uk"])
     return out
 
 

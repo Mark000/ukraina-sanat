@@ -1,0 +1,220 @@
+{
+  "title": "Kertaus: läksyt 13.11.2026",
+  "source": "Opettajan dokumentti «9. Урок 8.3-4 … 13.11.2026», kohta Домашнє завдання (päivitetty 3.12.2026)",
+  "homework": [
+    "Kirja s. 124, tehtävä 3: kuuntele, lue ja käännä teksti «Веселих свят!» · s. 125, tehtävä 4",
+    "Työkirja s. 65, tehtävät 12, 13 ja 14 (päivämäärät)",
+    "Sijamuotoharjoitukset netissä: genetiivi, instrumentaali, lokatiivi (myös г–з, х–с, к–ц ja monikko), akkusatiivi"
+  ],
+  "sets": [
+    {
+      "id": "wb12", "title": "Яке сьогодні число?", "src": "Työkirja s. 65, tehtävä 12",
+      "intro": "Kysymys «Яке число?» → järjestysluku nominatiivissa, neutri (koska число on neutri), ja kuukausi genetiivissä: <i>Сьогодні <b>третє</b> грудня.</i> Päivät lasketaan tämän päivän päivämäärästä.",
+      "gen": "today", "g": "paivamaarat"
+    },
+    {
+      "id": "wb13", "title": "Päivämäärä sanoin", "src": "Työkirja s. 65, tehtävä 13",
+      "intro": "Kirjoita päivämäärä sanoin kuten mallissa: <i>1.12 – Сьогодні <b>перше грудня</b>.</i> Järjestysluku neutrissä (-е), kuukausi genetiivissä.",
+      "g": "paivamaarat",
+      "items": [
+        {"t": "date", "d": "23.03", "f": "nom", "q": "Сьогодні …"},
+        {"t": "date", "d": "10.10", "f": "nom", "q": "Сьогодні …"},
+        {"t": "date", "d": "15.04", "f": "nom", "q": "Сьогодні …"},
+        {"t": "date", "d": "07.11", "f": "nom", "q": "Сьогодні …"},
+        {"t": "date", "d": "27.05", "f": "nom", "q": "Сьогодні …"},
+        {"t": "date", "d": "19.08", "f": "nom", "q": "Сьогодні …"},
+        {"t": "date", "d": "09.06", "f": "nom", "q": "Сьогодні …"},
+        {"t": "date", "d": "19.02", "f": "nom", "q": "Сьогодні …"},
+        {"t": "date", "d": "01.09", "f": "nom", "q": "Сьогодні …"},
+        {"t": "date", "d": "20.07", "f": "nom", "q": "Сьогодні …"},
+        {"t": "date", "d": "22.01", "f": "nom", "q": "Сьогодні …"}
+      ]
+    },
+    {
+      "id": "wb14", "title": "Коли? Іменини", "src": "Työkirja s. 65, tehtävä 14",
+      "intro": "Kysymys «Коли?» → genetiivi: järjestysluku päätteellä <b>-ого</b> (третій → <b>третього</b>) ja kuukausi genetiivissä. Malli: <i>Володимир святкує іменини <b>двадцять восьмого липня</b> (28.07).</i> Vain viimeinen osa taipuu: двадцять <b>восьмого</b>.",
+      "g": "paivamaarat",
+      "items": [
+        {"t": "date", "d": "23.03", "f": "gen", "q": "Галина святкує іменини …"},
+        {"t": "date", "d": "18.05", "f": "gen", "q": "Ірина святкує іменини …"},
+        {"t": "date", "d": "08.09", "f": "gen", "q": "Наталя святкує іменини …"},
+        {"t": "date", "d": "03.06", "f": "gen", "q": "Олена святкує іменини …"},
+        {"t": "date", "d": "21.11", "f": "gen", "q": "Михайло святкує іменини …"},
+        {"t": "date", "d": "09.01", "f": "gen", "q": "Степан святкує іменини …"},
+        {"t": "date", "d": "17.07", "f": "gen", "q": "Марта святкує іменини …"},
+        {"t": "date", "d": "08.05", "f": "gen", "q": "Марко святкує іменини …"},
+        {"t": "date", "d": "13.12", "f": "gen", "q": "Андрій святкує іменини …"},
+        {"t": "date", "d": "27.10", "f": "gen", "q": "Назар святкує іменини …"},
+        {"t": "date", "d": "01.12", "f": "gen", "q": "Роман святкує іменини …"},
+        {"t": "date", "d": "30.09", "f": "gen", "q": "Софія святкує іменини …"},
+        {"t": "date", "d": "19.12", "f": "gen", "q": "Микола святкує іменини …"},
+        {"t": "date", "d": "24.07", "f": "gen", "q": "Ольга святкує іменини …"},
+        {"t": "date", "d": "11.11", "f": "gen", "q": "Анастасія святкує іменини …"},
+        {"t": "date", "d": "12.07", "f": "gen", "q": "Петро і Павло святкують іменини …"}
+      ]
+    },
+    {
+      "id": "svyata", "title": "Свята: коли святкують?", "src": "Kirja s. 122–124, tehtävät 1–2 ja teksti",
+      "intro": "Vastaa «Коли?»-muodolla (genetiivi). Kirjan päivämäärät ovat vanhan juliaanisen kalenterin mukaisia; vuodesta 2023 Ukraina viettää joulua 25.12. Molemmat hyväksytään.",
+      "g": "paivamaarat",
+      "items": [
+        {"t": "date", "d": "01.01", "f": "gen", "q": "Коли в Україні святкують Новий рік?"},
+        {"t": "type", "q": "Коли святкують Різдво? (kirja: 7.01, nykyään 25.12)", "a": ["сьомого січня", "двадцять п'ятого грудня"], "ex": "Kirjassa <b>сьомого січня</b>. Vuoden 2023 kalenteriuudistuksen jälkeen <b>двадцять п'ятого грудня</b>, ja opettajan uudemmassa kirjassa on jo tämä."},
+        {"t": "type", "q": "Коли Святвечір? (kirja: 6.01, nykyään 24.12)", "a": ["шостого січня", "двадцять четвертого грудня"], "ex": "Kirjassa <b>шостого січня</b>, nykyään <b>двадцять четвертого грудня</b> (opettajan materiaali: 24.12 Святвечір)."},
+        {"t": "date", "d": "14.01", "f": "gen", "q": "Коли святкують Старий Новий рік?"},
+        {"t": "date", "d": "18.01", "f": "gen", "q": "Коли Щедрий вечір (за підручником)?"},
+        {"t": "date", "d": "28.06", "f": "gen", "q": "Коли День Конституції України?"},
+        {"t": "date", "d": "24.08", "f": "gen", "q": "Коли День Незалежності України?"},
+        {"t": "date", "d": "07.07", "f": "gen", "q": "Коли День Святого Івана (Івана Купала) за підручником?"},
+        {"t": "date", "d": "01.05", "f": "gen", "q": "Коли День праці?"},
+        {"t": "date", "d": "08.03", "f": "gen", "q": "Коли Міжнародний жіночий день?"},
+        {"t": "date", "d": "01.10", "f": "gen", "q": "Коли День захисника України?"},
+        {"t": "date", "d": "06.12", "f": "gen", "q": "Коли День Незалежності Фінляндії?"}
+      ]
+    },
+    {
+      "id": "tekst", "title": "Текст «Веселих свят!»: переклад", "src": "Kirja s. 124–125, tehtävä 3",
+      "intro": "Lue lause (ja kuuntele 🔊), käännä se ääneen suomeksi ja katso sitten käännös. Arvioi itse, menikö.",
+      "items": [
+        {"t": "tr", "uk": "Ви вже знаєте, коли в Україні святкують деякі свята.", "fi": "Tiedätte jo, milloin Ukrainassa vietetään joitakin juhlapyhiä."},
+        {"t": "tr", "uk": "Наприклад, Новий рік, як і в багатьох інших країнах, святкують першого січня.", "fi": "Esimerkiksi uutta vuotta vietetään, kuten monissa muissakin maissa, ensimmäisenä tammikuuta."},
+        {"t": "tr", "uk": "Проте українці мають ще багато інших свят з цікавими традиціями.", "fi": "Ukrainalaisilla on kuitenkin vielä paljon muita juhlia, joilla on kiinnostavia perinteitä."},
+        {"t": "tr", "uk": "Так, чотирнадцятого січня в Україні ще й зараз святкують Старий Новий рік.", "fi": "Niinpä Ukrainassa vietetään vielä nykyäänkin neljäntenätoista tammikuuta vanhaa uutta vuotta."},
+        {"t": "tr", "uk": "Адже за старим юліанським календарем новий рік починався саме в цей день.", "fi": "Vanhan juliaanisen kalenterin mukaan uusi vuosi nimittäin alkoi juuri tänä päivänä."},
+        {"t": "tr", "uk": "Кажуть, що, якщо хочеш мати добрий новий рік, перший твій гість у цей день має бути молодим хлопцем.", "fi": "Sanotaan, että jos haluat hyvän uuden vuoden, ensimmäisen vieraasi tänä päivänä pitää olla nuori poika."},
+        {"t": "tr", "uk": "Тому дуже рано вранці 14 січня на вулицях можна побачити багато хлопців, які ходять від хати до хати, сиплять зерно та бажають доброго нового року.", "fi": "Siksi aikaisin aamulla 14. tammikuuta kaduilla näkee paljon poikia, jotka kulkevat talosta taloon, sirottelevat jyviä ja toivottavat hyvää uutta vuotta."},
+        {"t": "tr", "uk": "За це люди дають їм гроші. Дівчата ж у цей день в гості не ходять.", "fi": "Siitä ihmiset antavat heille rahaa. Tytöt taas eivät tänä päivänä mene kylään."},
+        {"t": "tr", "uk": "Навесні, зазвичай у квітні, українці святкують найбільше релігійне свято – Великдень.", "fi": "Keväällä, yleensä huhtikuussa, ukrainalaiset viettävät suurinta uskonnollista juhlaa – pääsiäistä."},
+        {"t": "tr", "uk": "Тиждень перед цим святом прибирають усе: і будинки, і сади, і парки, і вулиці.", "fi": "Viikkoa ennen tätä juhlaa siivotaan kaikki: talot, puutarhat, puistot ja kadut."},
+        {"t": "tr", "uk": "Прибирати закінчують у четвер, тому цей день у народі називають «Чистий четвер».", "fi": "Siivoaminen saadaan päätökseen torstaina, siksi kansa kutsuu tätä päivää «puhtaaksi torstaiksi» (kiirastorstai)."},
+        {"t": "tr", "uk": "У суботу, день перед Великоднем, зазвичай печуть паску – спеціальний солодкий хліб, роблять писанки – гарно декоровані яйця.", "fi": "Lauantaina, pääsiäistä edeltävänä päivänä, leivotaan yleensä paskaa – erityistä makeaa leipää – ja tehdään pysankoja – kauniisti koristeltuja munia."},
+        {"t": "tr", "uk": "Потім у кошик кладуть ковбасу, шинку, яйця, масло, сир, сіль, паску і хрін та несуть усе це в церкву святити.", "fi": "Sitten koriin laitetaan makkaraa, kinkkua, munia, voita, juustoa, suolaa, paskaa ja piparjuurta, ja kaikki viedään kirkkoon siunattavaksi."},
+        {"t": "tr", "uk": "Вночі люди зазвичай ідуть на велику святкову Літургію, а вранці їдять сніданок з продуктів, які є в кошику.", "fi": "Yöllä ihmiset menevät yleensä suureen juhlaliturgiaan, ja aamulla he syövät aamiaiseksi korissa olevia ruokia."},
+        {"t": "tr", "uk": "Потім усі йдуть в гості або в парк, де молоді люди та діти співають пісні та грають спеціальні ігри – гаївки.", "fi": "Sitten kaikki menevät kylään tai puistoon, jossa nuoret ja lapset laulavat lauluja ja leikkivät erityisiä leikkejä – gaivkoja."},
+        {"t": "tr", "uk": "Святкують Великдень три дні.", "fi": "Pääsiäistä vietetään kolme päivää."},
+        {"t": "tr", "uk": "У понеділок після Великодня дівчатам дуже небезпечно ходити по вулицях, бо там їх чекають і обливають водою хлопці.", "fi": "Pääsiäisen jälkeisenä maanantaina tyttöjen on hyvin vaarallista kulkea kaduilla, koska siellä pojat odottavat heitä ja kastelevat heidät vedellä."},
+        {"t": "tr", "uk": "Добре, якщо погода в цей день тепла і сонячна.", "fi": "On hyvä, jos sää on tänä päivänä lämmin ja aurinkoinen."},
+        {"t": "tr", "uk": "День Святої Трійці – ще один вихідний в Україні.", "fi": "Pyhän kolminaisuuden päivä (helluntai) on vielä yksi vapaapäivä Ukrainassa."},
+        {"t": "tr", "uk": "Його святкують зазвичай у червні через 50 днів після Великодня.", "fi": "Sitä vietetään yleensä kesäkuussa, 50 päivää pääsiäisen jälkeen."},
+        {"t": "tr", "uk": "Українці це свято ще називають Зелені свята.", "fi": "Ukrainalaiset kutsuvat tätä juhlaa myös «vihreiksi pyhiksi»."},
+        {"t": "tr", "uk": "Адже є традиція прикрашати в ці дні будинки чи квартири зеленими листками дерев.", "fi": "On nimittäin perinne koristella näinä päivinä talot tai asunnot puiden vihreillä lehdillä."},
+        {"t": "tr", "uk": "Сьомого липня в Україні святкують День Святого Івана.", "fi": "Seitsemäntenä heinäkuuta Ukrainassa vietetään Pyhän Johanneksen päivää (juhannusta)."},
+        {"t": "tr", "uk": "Це релігійне свято, але не вихідний день. Люди називають це свято також Івана Купала.", "fi": "Se on uskonnollinen juhla, mutta ei vapaapäivä. Ihmiset kutsuvat tätä juhlaa myös Ivana Kupalaksi."},
+        {"t": "tr", "uk": "Шостого липня ввечері молоді хлопці та дівчата йдуть до річки.", "fi": "Kuudentena heinäkuuta illalla nuoret pojat ja tytöt menevät joelle."},
+        {"t": "tr", "uk": "Там дівчата шукають квіти і роблять з них вінки. Хлопці в цей час роблять вогнище.", "fi": "Siellä tytöt etsivät kukkia ja tekevät niistä seppeleitä. Pojat tekevät sillä aikaa nuotion."},
+        {"t": "tr", "uk": "Усі співають народні пісні.", "fi": "Kaikki laulavat kansanlauluja."},
+        {"t": "tr", "uk": "Потім дівчата кидають вінки в річку, а хлопці ловлять вінки тих дівчат, які їм подобаються.", "fi": "Sitten tytöt heittävät seppeleet jokeen, ja pojat nappaavat niiden tyttöjen seppeleet, joista he pitävät."},
+        {"t": "tr", "uk": "Коли вже темно, молоді пари стрибають разом через вогнище.", "fi": "Kun on jo pimeää, nuoret parit hyppäävät yhdessä nuotion yli."},
+        {"t": "tr", "uk": "Це, справді, дуже романтичне свято.", "fi": "Se on todella hyvin romanttinen juhla."}
+      ]
+    },
+    {
+      "id": "tekst4", "title": "Ви живете в Україні", "src": "Kirja s. 125, tehtävä 4",
+      "intro": "Valitse oikea vastaus tekstin «Веселих свят!» perusteella.",
+      "items": [
+        {"t": "mc", "q": "Ви дівчина. Сьогодні – 14 січня. Вранці Ви…", "o": ["ідете в гості", "ідете від хати до хати і вітаєте з Новим роком", "не йдете в гості"], "a": 2, "ex": "«Дівчата ж у цей день в гості не ходять.» Ensimmäisen vieraan pitää olla nuori poika."},
+        {"t": "mc", "q": "Перед Великоднем закінчуєте прибирати…", "o": ["у четвер", "у п'ятницю", "у неділю"], "a": 0, "ex": "«Прибирати закінчують у четвер, тому цей день … називають „Чистий четвер“.» У + akkusatiivi viikonpäivän kanssa: у четвер, у п'ятницю, у неділю."},
+        {"t": "mc", "q": "На Великдень у кошик Ви не кладете…", "o": ["паски", "яблук", "яєць"], "a": 1, "ex": "Koriin laitetaan makkaraa, kinkkua, munia, voita, juustoa, suolaa, paskaa ja piparjuurta, ei omenoita. Huomaa kieltolauseen genetiivi: не кладете <b>яблук</b> (яблука → monikon gen. яблук)."},
+        {"t": "mc", "q": "Ви хлопець. У понеділок після Великодня Ви…", "o": ["святите кошик у церкві", "робите вогнище", "обливаєте дівчат водою"], "a": 2, "ex": "«…там їх чекають і обливають водою хлопці.» Водою = instrumentaali (millä?)."},
+        {"t": "mc", "q": "Завтра День Святої Трійці. Ви прикрашаєте будинок…", "o": ["зеленими грушами", "зеленими листками паперу", "зеленими листками дерев"], "a": 2, "ex": "«…прикрашати … зеленими листками дерев.» Instrumentaalin monikko: -ими (adj.), -ами (subst.)."},
+        {"t": "mc", "q": "Сьогодні вечір перед святом Івана Купала. Ви дівчина. Ви…", "o": ["робите вінок з квітів", "ловите вінки хлопців", "робите вогнище"], "a": 0, "ex": "Tytöt etsivät kukkia ja tekevät niistä seppeleitä, pojat tekevät nuotion ja nappaavat seppeleet."}
+      ]
+    },
+    {
+      "id": "rod", "title": "Родовий відмінок (genetiivi)", "src": "Nettiharjoitukset: родовий 1–3", "g": "genetiivi",
+      "intro": "Kirjoita sulkeissa oleva sana oikeassa muodossa. Genetiivi tulee mm. sanojen немає, без, біля, до, для, після, багато jälkeen, kieltolauseen objektina ja «minkä?»-määreenä (магазин <i>чого?</i>).",
+      "items": [
+        {"t": "type", "q": "У магазині (жіночий одяг) продають сукні.", "a": ["жіночого одягу"], "ex": "Магазин <i>чого?</i> → genetiivi. Adjektiivi m. -ий → <b>-ого</b>; одяг on aine-/kokoavasana → <b>-у</b>."},
+        {"t": "type", "q": "Це магазин (іграшки).", "a": ["іграшок"], "ex": "Monikon genetiivi, nollapääte: іграшка → іграш<b>о</b>к. Kahden konsonantin väliin tulee liikkuva -о-."},
+        {"t": "type", "q": "У магазині (спорттовари) продають спортивний одяг.", "a": ["спорттоварів"], "ex": "Maskuliinin monikon genetiivi <b>-ів</b>: товари → товарів."},
+        {"t": "type", "q": "У мене немає (машина).", "a": ["машини"], "ex": "Немає + genetiivi. Feminiini -а → <b>-и</b>."},
+        {"t": "type", "q": "Я йду до (бабуся).", "a": ["бабусі"], "ex": "До + genetiivi. Feminiini -я → <b>-і</b>."},
+        {"t": "type", "q": "Я п'ю чай без (цукор).", "a": ["цукру"], "ex": "Без + genetiivi. Цукор on ainesana → -у, ja liikkuva -о- katoaa: цук<b>ру</b>."},
+        {"t": "type", "q": "Склянка (вода), будь ласка.", "a": ["води"], "ex": "Määrä + genetiivi (склянка <i>чого?</i>). вода → в<b>о</b>ди."},
+        {"t": "type", "q": "Це подарунок для (брат).", "a": ["брата"], "ex": "Для + genetiivi. Elollinen maskuliini → <b>-а</b>."},
+        {"t": "type", "q": "Після (урок) ми йдемо в кафе.", "a": ["уроку"], "ex": "Після + genetiivi. Урок on abstrakti/ajallinen → <b>-у</b> (уроку)."},
+        {"t": "type", "q": "Стілець стоїть біля (вікно).", "a": ["вікна"], "ex": "Біля + genetiivi. Neutri -о → <b>-а</b>."},
+        {"t": "type", "q": "Сьогодні двадцять четверте (серпень).", "a": ["серпня"], "ex": "Päivämäärässä kuukausi on aina genetiivissä: серпень → серп<b>ня</b> (liikkuva -е- katoaa)."},
+        {"t": "type", "q": "Українці мають багато (свята).", "a": ["свят"], "ex": "Багато + monikon genetiivi. Neutri свято → nollapääte <b>свят</b> (kuten tekstissä: «багато інших свят»)."},
+        {"t": "type", "q": "На вулицях можна побачити багато (хлопці).", "a": ["хлопців"], "ex": "Багато + monikon genetiivi. Хлопець → хлопці → хлопц<b>ів</b>."},
+        {"t": "type", "q": "Я не маю (час).", "a": ["часу"], "ex": "Kieltolauseen objekti on genetiivissä. Час → <b>часу</b> (abstrakti sana → -у)."},
+        {"t": "type", "q": "Чашка (кава) коштує 50 гривень.", "a": ["кави"], "ex": "Чашка <i>чого?</i> → кав<b>и</b>."},
+        {"t": "type", "q": "Ми йдемо до (Олена).", "a": ["олени"], "ex": "До + genetiivi. Олена → Олен<b>и</b>."}
+      ]
+    },
+    {
+      "id": "oru", "title": "Орудний відмінок (instrumentaali)", "src": "Nettiharjoitukset: орудний 1–3", "g": "instrumentaali",
+      "intro": "Instrumentaali vastaa kysymyksiin <i>ким? чим?</i>: з (kanssa), над, під, перед, між, ammatti (працювати ким?), väline (їхати поїздом). Päätteet: m./n. <b>-ом/-ем/-єм</b>, f. <b>-ою/-ею/-єю</b>, mon. <b>-ами/-ями</b>.",
+      "items": [
+        {"t": "type", "q": "Я п'ю каву з (молоко).", "a": ["молоком"], "ex": "З (kanssa) + instrumentaali. Neutri -о → <b>-ом</b>."},
+        {"t": "type", "q": "Я працюю (лікар).", "a": ["лікарем"], "ex": "Працювати <i>ким?</i> → instrumentaali. Pehmeä vartalo (-р, gen. лікаря) → <b>-ем</b>."},
+        {"t": "type", "q": "Лампа висить над (стіл).", "a": ["столом"], "ex": "Над + instrumentaali. Стіл → ст<b>о</b>лом (і → о, kun tavu ei enää ole suljettu)."},
+        {"t": "type", "q": "Я розмовляю з (сестра).", "a": ["сестрою"], "ex": "Feminiini -а → <b>-ою</b>."},
+        {"t": "type", "q": "Я цікавлюся (музика).", "a": ["музикою"], "ex": "Цікавитися <i>чим?</i> → instrumentaali, -а → <b>-ою</b>."},
+        {"t": "type", "q": "Перед (будинок) є сад.", "a": ["будинком"], "ex": "Перед + instrumentaali. Будинок → будинк<b>ом</b> (liikkuva -о- katoaa)."},
+        {"t": "type", "q": "Я люблю чай з (лимон).", "a": ["лимоном"], "ex": "Kova maskuliini → <b>-ом</b>."},
+        {"t": "type", "q": "Я йду в кіно з (подруга).", "a": ["подругою"], "ex": "Feminiini -а → <b>-ою</b>."},
+        {"t": "type", "q": "Кіт спить під (ліжко).", "a": ["ліжком"], "ex": "Під + instrumentaali (missä?). Neutri -о → <b>-ом</b>."},
+        {"t": "type", "q": "Ми йдемо в парк з (Марія).", "a": ["марією"], "ex": "Feminiini -ія → <b>-ією</b> (Марія → Марією)."},
+        {"t": "type", "q": "Я їду до Львова (поїзд).", "a": ["поїздом"], "ex": "Kulkuneuvo ilman prepositiota: їхати <i>чим?</i> → <b>поїздом</b>, автобусом, літаком."},
+        {"t": "type", "q": "Я пишу (ручка).", "a": ["ручкою"], "ex": "Väline: писати <i>чим?</i> → ручк<b>ою</b>."},
+        {"t": "type", "q": "Хлопці обливають дівчат (вода).", "a": ["водою"], "ex": "Väline: обливати <i>чим?</i> → вод<b>ою</b> (tekstistä «Веселих свят!»)."},
+        {"t": "type", "q": "Будинки прикрашають зеленими (листки).", "a": ["листками"], "ex": "Monikon instrumentaali: <b>-ами</b>. Adjektiivi samassa muodossa: зелен<b>ими</b> листк<b>ами</b>."},
+        {"t": "type", "q": "Я гуляю з (друзі).", "a": ["друзями"], "ex": "Друг → mon. друзі (г → з) → instr. друз<b>ями</b>."},
+        {"t": "type", "q": "Мама пишається (син).", "a": ["сином"], "ex": "Пишатися <i>ким?</i> → instrumentaali, -ом."}
+      ]
+    },
+    {
+      "id": "mis", "title": "Місцевий відмінок (lokatiivi)", "src": "Nettiharjoitukset: місцевий 1–3 (г–з, х–с, к–ц, monikko)", "g": "vaihtelu",
+      "intro": "Lokatiivi tulee aina prepositioiden у/в, на, по, при jälkeen (missä?). Pääte yleensä <b>-і</b>. Ennen -і-päätettä <b>г → з, к → ц, х → с</b>. Pääte <b>-у</b> sanoissa -ок/-ак/-ик/-ко ja lyhyissä yksitavuisissa (у парку). Monikko: <b>-ах/-ях</b>.",
+      "items": [
+        {"t": "type", "q": "Я живу в (Київ).", "a": ["києві"], "ex": "Vartalo muuttuu: Київ → Києв- (ї → є), pääte <b>-і</b>: Києві."},
+        {"t": "type", "q": "Книга лежить на (стіл).", "a": ["столі"], "ex": "Стіл → ст<b>о</b>л<b>і</b> (і → о avoimessa tavussa)."},
+        {"t": "type", "q": "Кіт сидить на (підлога).", "a": ["підлозі"], "ex": "<b>г → з</b> ennen -і: підлога → підло<b>з</b>і."},
+        {"t": "type", "q": "Що написано в (книга)?", "a": ["книзі"], "ex": "<b>г → з</b>: книга → кни<b>з</b>і."},
+        {"t": "type", "q": "Мій друг живе в (Прага).", "a": ["празі"], "ex": "<b>г → з</b>: Прага → Пра<b>з</b>і."},
+        {"t": "type", "q": "Ми зустрілися на (дорога).", "a": ["дорозі"], "ex": "<b>г → з</b>: дорога → доро<b>з</b>і."},
+        {"t": "type", "q": "Що в тебе в (рука)?", "a": ["руці"], "ex": "<b>к → ц</b>: рука → ру<b>ц</b>і."},
+        {"t": "type", "q": "Кава в (чашка).", "a": ["чашці"], "ex": "<b>к → ц</b>: чашка → чаш<b>ц</b>і."},
+        {"t": "type", "q": "Дівчата кидають вінки, вінки плавають на (річка).", "a": ["річці"], "ex": "<b>к → ц</b>: річка → річ<b>ц</b>і."},
+        {"t": "type", "q": "Моя сестра живе в (Америка).", "a": ["америці"], "ex": "<b>к → ц</b>: Америка → Амери<b>ц</b>і."},
+        {"t": "type", "q": "Я живу на третьому (поверх).", "a": ["поверсі"], "ex": "<b>х → с</b>: поверх → пове<b>рс</b>і. Järjestysluku lokatiivissa: на трет<b>ьому</b>."},
+        {"t": "type", "q": "Птах сидить на (вільха).", "a": ["вільсі"], "ex": "<b>х → с</b>: вільха (leppä) → віль<b>с</b>і."},
+        {"t": "type", "q": "Діти граються в (парк).", "a": ["парку"], "ex": "Lyhyt yksitavuinen maskuliini → <b>-у</b>: у парку (vrt. у саду, у лісі)."},
+        {"t": "type", "q": "Ковбаса і сир лежать у (кошик).", "a": ["кошику"], "ex": "Sanat -ик → lokatiivi <b>-у</b>: кошик → кошик<b>у</b> (ei «кошиці»)."},
+        {"t": "type", "q": "Мої батьки живуть у великому (будинок).", "a": ["будинку"], "ex": "Sanat -ок → <b>-у</b> (liikkuva о katoaa): будинок → будинк<b>у</b>."},
+        {"t": "type", "q": "Люди святять паски в (церква).", "a": ["церкві"], "ex": "Feminiini -а → <b>-і</b>: церкв<b>і</b>."},
+        {"t": "type", "q": "Діти не грають на (вулиця).", "a": ["вулиці"], "ex": "Feminiini -я → <b>-і</b>: вулиц<b>і</b>."},
+        {"t": "type", "q": "Взимку ми катаємося на лижах у (Карпати).", "a": ["карпатах"], "ex": "Monikon lokatiivi <b>-ах</b>: у Карпат<b>ах</b>."},
+        {"t": "type", "q": "У (магазини, mon.) зараз багато людей.", "a": ["магазинах"], "ex": "Monikon lokatiivi <b>-ах</b>: у магазин<b>ах</b>."},
+        {"t": "type", "q": "На (вулиці, mon.) багато хлопців.", "a": ["вулицях"], "ex": "Pehmeä vartalo → monikon lokatiivi <b>-ях</b>: на вулиц<b>ях</b> (vrt. tekstin «на вулицях»)."},
+        {"t": "type", "q": "Листки на (дерева, mon.) вже зелені.", "a": ["деревах"], "ex": "Neutrin monikko: дерева → на дерев<b>ах</b>."},
+        {"t": "type", "q": "У (села, mon.) Великдень святкують три дні.", "a": ["селах"], "ex": "Села → у сел<b>ах</b>."}
+      ]
+    },
+    {
+      "id": "zna", "title": "Знахідний відмінок (akkusatiivi)", "src": "Nettiharjoitukset: знахідний 1–2", "g": "akkusatiivi",
+      "intro": "Akkusatiivi = suora objekti (<i>кого? що?</i>) ja suunta у/в, на (куди?). Feminiini -а → <b>-у</b>, -я → <b>-ю</b>. Eloton maskuliini ja neutri = nominatiivi. Elollinen maskuliini = genetiivi (брата). Monikko: eloton = nom., elollinen = gen.",
+      "items": [
+        {"t": "type", "q": "Я бачу (сестра).", "a": ["сестру"], "ex": "Feminiini -а → <b>-у</b>."},
+        {"t": "type", "q": "Я дуже люблю (кава).", "a": ["каву"], "ex": "Feminiini -а → <b>-у</b>."},
+        {"t": "type", "q": "Я маю (брат).", "a": ["брата"], "ex": "Elollinen maskuliini: akkusatiivi = genetiivi → брат<b>а</b>."},
+        {"t": "type", "q": "Я купую (хліб).", "a": ["хліб"], "ex": "Eloton maskuliini: akkusatiivi = nominatiivi."},
+        {"t": "type", "q": "Відкрий, будь ласка, (вікно).", "a": ["вікно"], "ex": "Neutri: akkusatiivi = nominatiivi."},
+        {"t": "type", "q": "У суботу печуть (паска).", "a": ["паску"], "ex": "-а → <b>-у</b>: паск<b>у</b>."},
+        {"t": "type", "q": "Я знаю (Марія).", "a": ["марію"], "ex": "-я → <b>-ю</b>: Марі<b>ю</b>."},
+        {"t": "type", "q": "Діти йдуть у (школа).", "a": ["школу"], "ex": "Suunta (куди?): у/в + akkusatiivi."},
+        {"t": "type", "q": "Влітку ми їдемо на (море).", "a": ["море"], "ex": "Suunta на + akkusatiivi; neutri ei muutu."},
+        {"t": "type", "q": "Люди несуть (кошик) у церкву.", "a": ["кошик"], "ex": "Eloton maskuliini = nominatiivi."},
+        {"t": "type", "q": "Я чекаю на (друг).", "a": ["друга"], "ex": "Чекати на + akkusatiivi; elollinen → друг<b>а</b>."},
+        {"t": "type", "q": "Дівчата шукають (квіти).", "a": ["квіти"], "ex": "Eloton monikko: akkusatiivi = nominatiivi."},
+        {"t": "type", "q": "Хлопці ловлять (вінки).", "a": ["вінки"], "ex": "Eloton monikko = nominatiivi."},
+        {"t": "type", "q": "Хлопці обливають водою (дівчата).", "a": ["дівчат"], "ex": "Elollinen monikko: akkusatiivi = genetiivi → дівчат (nollapääte)."},
+        {"t": "type", "q": "Усі співають народну (пісня).", "a": ["пісню"], "ex": "-я → <b>-ю</b>; adjektiivi feminiinissä -а → <b>-у</b>: народн<b>у</b> пісн<b>ю</b>."},
+        {"t": "type", "q": "Українці святкують (Великдень) три дні.", "a": ["великдень"], "ex": "Eloton maskuliini = nominatiivi."},
+        {"t": "type", "q": "Я п'ю (вода).", "a": ["воду"], "ex": "-а → <b>-у</b>."},
+        {"t": "type", "q": "Я бачу (хлопці) на вулиці.", "a": ["хлопців"], "ex": "Elollinen monikko = genetiivi: хлопц<b>ів</b>."}
+      ]
+    }
+  ]
+}
