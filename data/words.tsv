@@ -954,7 +954,7 @@
 канцтовари
 одинадцятий
 
-@L9	Урок 8.4–8.5 – ensi tunnille (päivämäärät, juhlapyhät, «Веселих свят!»)
+@L9	Урок 8.4–8.5 · 13.11 (päivämäärät, juhlapyhät, «Веселих свят!»)
 коли
 День матері
 ходити
@@ -1092,6 +1092,7 @@
 коли
 бачити
 час
+іти
 ходити
 кажуть
 шукати
@@ -1171,6 +1172,7 @@
 масло
 цукор
 сіль
+яблуко
 снідати
 парк
 село
@@ -1187,6 +1189,7 @@
 дерево
 гість
 ручка
+папір
 одяг
 чашка
 склянка
@@ -1203,6 +1206,7 @@
 сад
 поверх
 ковбаса
+ж	taas, puolestaan (korostava partikkeli)	Дівчата ж … не ходять.
 немає
 пара
 вітати
@@ -1215,6 +1219,7 @@
 небезпечно
 Різдво
 пишатися	olla ylpeä (+ instr.)
+йти в гості	mennä kylään	в гості = kylään, в гостях = kylässä
 хата
 іграшка
 продукт
@@ -1257,6 +1262,7 @@
 День Конституції України
 паска
 шинка
+святковий	juhla-, juhlava	святкова Літургія
 дванадцятий
 Щедрий вечір
 листок
@@ -1289,6 +1295,83 @@
 спорттовари
 вільха	leppä (puu)
 Карпати
+груша	päärynä
+літургія	liturgia, jumalanpalvelus
+
+@L10	Урок 8.6 · 4.12 · Котра година? (kellonajat, aukioloajat)
+зараз
+треба
+піти
+вибачте
+вийти
+другий
+перший
+о другій ночі	kello kaksi yöllä
+ніч
+ранок
+вечір
+година
+хвилина
+день тижня	viikonpäivä
+тиждень
+піти раніше	lähteä aikaisemmin
+раніше
+половина
+п'ять
+десять
+третій
+п'ятнадцять
+двадцять
+тридцять
+сорок
+п'ятдесят
+четвертий
+п'ятий
+аптека
+ресторан
+музей
+народитися
+Котра година?	Paljonko kello on?	vastaus: järjestysluku feminiinissä, esim. третя (година)
+Котра зараз година?	Paljonko kello nyt on?
+мені треба	minun täytyy, minun pitää
+об	о-preposition muoto vokaalin edellä	об одинадцятій, об осьмій
+Усе добре!	Kaikki hyvin!
+на жаль
+послухати	kuunnella (perf.)	Послухайте! = Kuunnelkaa!
+правило	sääntö
+відчинено	avoinna, auki (kyltti)
+чоловічий одяг
+годинник
+шостий
+рівно	tasan	рівно третя = tasan kolme
+двадцять хвилин на сьому	kaksikymmentä yli kuusi (6.20)
+о сьомій тридцять	kello 7.30 (mihin aikaan)
+о сьомій ранку	kello seitsemän aamulla
+сьомий
+текст	teksti
+пів на восьму	puoli kahdeksan (7.30)	пів на + akk., seuraava tunti
+о восьмій вечора	kello kahdeksan illalla
+восьмий
+зачинено	suljettu (kyltti)
+О котрій годині?	Mihin aikaan? Monelta?	vastaus: о + lokatiivi, esim. о третій
+за десять десята	kymmentä vaille kymmenen (9.50)	за + minuutit + seuraava tunti
+десятий
+чверть	neljännes, vartti	чверть на дванадцяту = varttia yli 11
+опівночі	keskiyöllä
+відчинятися	aueta (esim. kauppa)	відчиняється о восьмій
+зачинятися	sulkeutua, mennä kiinni	зачиняється о двадцять другій
+опівдні	keskipäivällä
+дванадцятий
+перукарня	kampaamo, parturi
+дев'ятий
+одинадцятий
+канцтовари
+ювелірний магазин
+хлібний магазин
+кількісний числівник
+порядковий числівник
+називний відмінок
+місцевий відмінок
 
 @OHJ	Tehtävänannot ja kirjan rakenne
 Напишіть…	Kirjoittakaa…	inf. написати
