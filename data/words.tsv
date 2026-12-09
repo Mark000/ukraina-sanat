@@ -36,31 +36,47 @@
 говорити	puhua
 ще	vielä
 вже	jo	myös: уже
+Як ваші справи?	Mitä teille kuuluu?
 трохи	vähän
+Де ти живеш?	Missä asut?
 гарний	hyvä, kaunis
 разом	yhdessä
 дівчина	tyttö; tyttöystävä
 вдома	kotona
 тиждень	viikko
+Як тебе звати?	Mikä sinun nimesi on?
 радий	iloinen	nainen: рада
 обід	lounas
+пити каву	juoda kahvia
 чудовий	loistava, upea
 погода	sää
 тепло	lämmintä
+Іде дощ.	Sataa vettä.
 зима	talvi
 весна	kevät
 літо	kesä
 осінь	syksy
+Я почуваюся не дуже добре.	En voi kovin hyvin.
 ресторан	ravintola
 парк	puisto
 гуляти	kävellä, ulkoilla
+зустрічатися з друзями	tavata ystäviä
+Розповідаємо про себе.	Kerromme itsestämme.
 свято	juhla
+вихідні дні	vapaapäivät
 втомлений	väsynyt	nainen: втомлена
 вільний час	vapaa-aika
+Що ти робиш у вільний час?	Mitä teet vapaa-ajallasi?
 вивчати	opiskella (jotakin)
 свіжий сік	tuore mehu
+Мені подобається…	Pidän (jostakin)…	+ nominatiivi: Мені подобається осінь
+Мене звати…	Nimeni on…
+займатися йогою	harrastaa joogaa
+Скільки тобі років?	Kuinka vanha olet?
+пори року	vuodenajat
 День народження	syntymäpäivä
 їздити на авто	ajaa autolla
+Ласкаво просимо!	Tervetuloa!
 нормальний	tavallinen, normaali
 планувати	suunnitella, aikoa
 настрій	mieliala
@@ -68,29 +84,13 @@
 рис	riisi
 схвильований	jännittynyt, huolestunut	nainen: схвильована
 студентка	opiskelija (nainen)	mies: студент
+Світить сонце.	Aurinko paistaa.
 професія	ammatti
 фотограф	valokuvaaja	nainen: фотографиня
 архітектор	arkkitehti
-грати в хокей	pelata jääkiekkoa
-Як ваші справи?	Mitä teille kuuluu?
-Де ти живеш?	Missä asut?
-Як тебе звати?	Mikä sinun nimesi on?
-пити каву	juoda kahvia
-Іде дощ.	Sataa vettä.
-Я почуваюся не дуже добре.	En voi kovin hyvin.
-зустрічатися з друзями	tavata ystäviä
-Розповідаємо про себе.	Kerromme itsestämme.
-вихідні дні	vapaapäivät
-Що ти робиш у вільний час?	Mitä teet vapaa-ajallasi?
-Мені подобається…	Pidän (jostakin)…	+ nominatiivi: Мені подобається осінь
-Мене звати…	Nimeni on…
-займатися йогою	harrastaa joogaa
-Скільки тобі років?	Kuinka vanha olet?
-пори року	vuodenajat
-Ласкаво просимо!	Tervetuloa!
-Світить сонце.	Aurinko paistaa.
 кататися на велосипеді	pyöräillä
 Дує вітер.	Tuulee.
+грати в хокей	pelata jääkiekkoa
 будівельна компанія	rakennusyhtiö
 хмарно	pilvistä
 фотографувати	valokuvata
@@ -117,24 +117,24 @@
 рідний дім	koti, lapsuudenkoti	рідний = oma, synnyin-
 рідний	oma, synnyin-, rakas (рідне місто = kotikaupunki)
 комп'ютер	tietokone
+Якого кольору…?	Minkä värinen…?	колір → gen. кольору
 перший поверх	ensimmäinen kerros
 другий поверх	toinen kerros
-мило	saippua
-город	kasvimaa
-телевізор	televisio
-підвал	kellari	у підвалі
-Батьківщина	kotimaa, isänmaa
-горище	ullakko	на горищі
-особняк	omakotitalo, huvila
-унітаз	WC-istuin
-душ	suihku
-Якого кольору…?	Minkä värinen…?	колір → gen. кольору
 На якому поверсі ти живеш?	Missä kerroksessa asut?
 Я живу на третьому поверсі.	Asun kolmannessa kerroksessa.
 Запитай, будь ласка…	Kysy, ole hyvä…	+ akkusatiivi: Запитай Леену
 Скажи, будь ласка…	Sano, ole hyvä…
 Сподіваюся, тобі стане краще.	Toivottavasti voit pian paremmin.
+мило	saippua
+душ	suihku
+город	kasvimaa
+телевізор	televisio
 вирішувати проблему	ratkaista ongelma	myös: усувати проблему
+підвал	kellari	у підвалі
+Батьківщина	kotimaa, isänmaa
+горище	ullakko	на горищі
+особняк	omakotitalo, huvila
+унітаз	WC-istuin
 розташовуватися	sijaita	Де розташований комод?
 мікрохвильовка	mikro (puhek.)	= мікрохвильова піч
 духова піч	uuni	= духовка
@@ -143,12 +143,16 @@
 умивальник	pesuallas, lavuaari
 
 @L3	3 · 2.10 · Oudot talot, стояти/лежати/висіти
+Чи хотіли б ви…?	Haluaisitteko…?
+скільки часу	kuinka kauan
+кажуть	sanotaan
 правда	totuus; totta
 бо	koska, sillä
 лише	vain
 навіть	jopa
 такий самий	samanlainen
 зрозуміти	ymmärtää
+вибачте	anteeksi
 машина	auto
 завжди	aina
 точно	tarkasti
@@ -161,6 +165,7 @@
 звичайно	tietenkin, tietysti
 справді	todella, tosiaan
 мабуть	luultavasti, ehkä
+стоїть на землі	seisoo maassa
 скоро	pian
 план	suunnitelma
 їсти	syödä	їм, їси, їсть
@@ -176,9 +181,9 @@
 вікно	ikkuna
 називати	kutsua, nimittää
 суп	keitto
+фрукти	hedelmät	yks. фрукт
 кухня	keittiö
 обіцяти	luvata
-вибачте	anteeksi
 всередині	sisällä, sisäpuolella
 особливий	erityinen
 дуже дивний	todella outo
@@ -186,25 +191,31 @@
 газета	sanomalehti
 одяг	vaatteet
 стіна	seinä
+ходити по стінах	kävellä seiniä pitkin
 шафа	kaappi
 підлога	lattia
 небо	taivas
 пляшка	pullo
 почуватися дивно	tuntea olonsa oudoksi
 варити	keittää	варю, варять
+Його будували…	Sitä rakennettiin…
 адже	sillä, -han/-hän
 неможливо	mahdotonta
+ванна кімната	kylpyhuone
 зал	sali
+вниз дахом	katto alaspäin
 німець	saksalainen (mies)	mon. німці
 автор	tekijä
 дзеркало	peili
 крісло	nojatuoli
+коли-небудь	koskaan, joskus
 подушка	tyyny
 зручно	mukavaa, kätevää
 спальня	makuuhuone
 дивувати	hämmästyttää
 балкон	parveke
 вживати	käyttää (sanaa, ruokaa)
+точніше	tarkemmin sanottuna
 посуд	astiat
 намалювати	piirtää, maalata
 рушник	pyyhe
@@ -214,32 +225,21 @@
 дизайнер	suunnittelija
 знизу вгору	alhaalta ylöspäin
 кошик	kori
+зубна паста	hammastahna
+догори ногами	ylösalaisin
 килим	matto, ryijy
+зубна щітка	hammasharja
 незвичайний	epätavallinen
 дизайн	design, muotoilu
 вітальня	olohuone
 чайник	vedenkeitin
 полиця	hylly
 монітор	näyttö
-ванна кімната	kylpyhuone
+штори	verhot
 стеля	sisäkatto
+книжкова шафа	kirjahylly, kirjakaappi
 текти	virrata, valua	тече
 традиційний	perinteinen
-Чи хотіли б ви…?	Haluaisitteko…?
-скільки часу	kuinka kauan
-кажуть	sanotaan
-стоїть на землі	seisoo maassa
-фрукти	hedelmät	yks. фрукт
-ходити по стінах	kävellä seiniä pitkin
-Його будували…	Sitä rakennettiin…
-вниз дахом	katto alaspäin
-коли-небудь	koskaan, joskus
-точніше	tarkemmin sanottuna
-зубна паста	hammastahna
-догори ногами	ylösalaisin
-зубна щітка	hammasharja
-штори	verhot
-книжкова шафа	kirjahylly, kirjakaappi
 висіти	riippua	висить, висять
 люстра	kattokruunu
 вазон	ruukkukasvi
@@ -259,8 +259,10 @@
 зробити	tehdä (valmiiksi)	imperf. робити
 добрий	kiltti, hyvä
 інший	toinen, muu
+взяти з собою	ottaa mukaan
 шукати	etsiä
 Бог	Jumala
+своїми руками	omin käsin
 допомагати	auttaa
 приходити	tulla (paikalle)
 хтось	joku
@@ -268,6 +270,7 @@
 побачити	nähdä
 слухати	kuunnella
 річ	tavara, esine	fem.; mon. речі
+кожен	jokainen	myös: кожний
 сидіти	istua	сиджу, сидиш
 подумати	ajatella	подумати про щось
 вечір	ilta
@@ -281,6 +284,7 @@
 тобто	eli, toisin sanoen
 залежати від	riippua jostakin	+ genetiivi
 сон	uni	mon. сни; gen. сну (printed Р.в. -у)
+бачити сни	nähdä unia
 десь	jossain
 тому	siksi
 готувати	valmistaa ruokaa
@@ -302,11 +306,13 @@
 продавати	myydä	продають
 приносити	tuoda
 подорожувати	matkustaa	подорожування = matkustaminen
+отримувати подарунки	saada lahjoja
 довгий	pitkä
 високий	korkea; pitkä
 простий	yksinkertainen
 український	ukrainalainen	Україна → український
 дерево	puu	з дерева = puusta
+дорослі	aikuiset
 улюблений	lempi-, suosikki-
 центр	keskusta, keskikohta	у центрі кімнати = huoneen keskellä
 ручка	kynä
@@ -314,27 +320,35 @@
 взуття	jalkineet, kengät	kollektiivi, neutri
 костюм	asu, puku
 квітка	kukka	mon. квіти
+тварини	eläimet
 колір	väri
 приємно	mukavaa
 носити	pitää yllä; kantaa	ношу, носять
 поверх	kerros
+дарувати подарунки	antaa lahjoja
 герой	sankari; (sadun) hahmo	gen. героя;  казкові герої
 бажання	toive	mon. бажання
 доба	vuorokausi
+без вихідних	ilman vapaapäiviä
 виконувати бажання	toteuttaa toiveita
 Різдво	joulu
+за три тижні до Різдва	kolme viikkoa ennen joulua
 диво	ihme	mon. gen. див: час див = ihmeiden aika
+гості	vieraat
 іграшка	lelu; joulukoriste
 територія	alue
 дитячий	lasten-	дитина → дитячий
 домашній	koti-, kotoinen	дім → домашній
 кабінет	työhuone
 стиль	tyyli
+стати реальністю	toteutua
 приватний	yksityinen
 малювати	piirtää
 малюнок	piirustus
 казка	satu
+як у казці	kuin sadussa
 область	alue (hallinnollinen)
+рослини	kasvit
 приїжджати	saapua (kulkuneuvolla)
 сучасний	nykyaikainen, moderni
 мішок	säkki
@@ -342,10 +356,13 @@
 традиція	perinne
 ковдра	peitto
 Біблія	Raamattu
+чорнило	muste
 народний	kansan-, kansallinen	народ → народний
+капці	tossut
 клей	liima
 мапа	kartta
 тканина	kangas
+фарби	maalit
 будиночок	pikkutalo
 куток	nurkka	у кутку = nurkassa
 перо	sulkakynä
@@ -359,31 +376,14 @@
 чемний	tottelevainen, kohtelias
 простирадло	lakana
 кольоровий	värillinen, väri-	колір → кольоровий
+кольорові олівці	värikynät
 цілодобово	ympäri vuorokauden
 сувенір	matkamuisto
 фігурка	hahmo, figuuri
 казковий	satumainen	казка → казковий
+казкові герої	satuhahmot
 неслухняний	tuhma
 майстерня	työpaja
-взяти з собою	ottaa mukaan
-своїми руками	omin käsin
-кожен	jokainen	myös: кожний
-бачити сни	nähdä unia
-отримувати подарунки	saada lahjoja
-дорослі	aikuiset
-тварини	eläimet
-дарувати подарунки	antaa lahjoja
-без вихідних	ilman vapaapäiviä
-за три тижні до Різдва	kolme viikkoa ennen joulua
-гості	vieraat
-стати реальністю	toteutua
-як у казці	kuin sadussa
-рослини	kasvit
-чорнило	muste
-капці	tossut
-фарби	maalit
-кольорові олівці	värikynät
-казкові герої	satuhahmot
 вата	vanu
 різні папки	erilaiset kansiot
 новорічні іграшки	joulukoristeet
@@ -424,6 +424,7 @@
 стіл	pöytä	gen. стола (myös столу), lok. на столі
 сім'я	perhe
 поставити	laittaa (pystyyn)	→ стоїть
+Телефон лежить переді мною.	Puhelin on edessäni.
 ввечері	illalla	myös: увечері
 яйце	kananmuna	mon. яйця
 покласти	laittaa (makaamaan)	→ лежить
@@ -439,10 +440,13 @@
 ложка	lusikka
 виделка	haarukka
 стілець	tuoli	instr. стільцем
+пляшка молока	maitopullo
 зручний	mukava
 проводити час	viettää aikaa
+З вікна видно море.	Ikkunasta näkyy meri.
 картина	taulu, maalaus
 книжка	kirja
+коло	vieressä, lähellä	+ genetiivi
 повісити	ripustaa	→ висить
 позаду	takana	+ genetiivi: позаду дивана
 фотографія	valokuva
@@ -455,24 +459,20 @@
 лампа	lamppu
 екран	näyttö, ruutu
 навпроти	vastapäätä	+ genetiivi
+меблі	huonekalut
 рюкзак	reppu
 піаніно	piano	ei taivu
 ваза	maljakko
-коло	vieressä, lähellä	+ genetiivi
-камін	takka
-духовка	uuni
-круглий	pyöreä
-меблі	huonekalut
-комод	lipasto
-тумбочка	yöpöytä
-Телефон лежить переді мною.	Puhelin on edessäni.
-пляшка молока	maitopullo
-З вікна видно море.	Ikkunasta näkyy meri.
 ваза з квітами	maljakko, jossa on kukkia
 вхідні двері	ulko-ovi	двері on vain monikossa
 У моїй квартирі немає сауни.	Asunnossani ei ole saunaa.	немає + genetiivi
+камін	takka
 навпроти каміна	takkaa vastapäätä
+духовка	uuni
+круглий	pyöreä
 Наша кухня поєднана з вітальнею.	Keittiömme on yhdistetty olohuoneeseen.
+комод	lipasto
+тумбочка	yöpöytä
 вішалка	naulakko
 табурет	jakkara
 письмовий стіл	kirjoituspöytä
@@ -491,14 +491,18 @@
 
 @L6	6 · 30.10 · Tämä outo maailma (kirja s. 108–109)
 сам	itse
+у будь-якому місці	missä tahansa
 кожний	jokainen	myös кожен
 боятися	pelätä
+здається	näyttää siltä
 звідси	täältä
+під землею	maan alla
 виглядати	näyttää (joltakin)	I konj.: виглядаю, виглядають
 вирішити	päättää, ratkaista
 відчувати	tuntea, aistia
 хоча б	edes
 бувати	olla (toistuvasti), käydä	I konj.: буваю, бувають
+головне	tärkeintä
 відкрити	avata
 справжній	oikea, aito
 змінити	muuttaa, vaihtaa
@@ -507,6 +511,7 @@
 спочатку	aluksi
 квиток	lippu
 зуб	hammas	gen. зуба;  рот із зубами
+овочі	vihannekset
 площа	pinta-ala; aukio
 внизу	alhaalla
 нагорі	ylhäällä
@@ -527,9 +532,14 @@
 на жаль	valitettavasti
 список	lista
 божевільний	hullu
+у формі	jonkin muotoinen	+ genetiivi
 замок	linna
 штат	osavaltio
+гори	vuoret
+ванна	kylpyamme
 рух	liike	gen. руху
+камінь	kivi
+рот із зубами	hampaallinen suu
 проте	kuitenkin
 відомий	tunnettu
 дах	katto (ulkokatto)
@@ -546,8 +556,10 @@
 перетворити на	muuttaa joksikin
 побудувати	rakentaa
 краса	kauneus
+поняття краси	käsitys kauneudesta, kauneuskäsitys
 копія	kopio
 рости	kasvaa
+покупки	ostokset
 кут	kulma
 складати	taittaa kokoon, koota	складатися = taittua kokoon; myös: koostua
 організувати	järjestää	I konj.
@@ -555,41 +567,29 @@
 На колір і смак товариш не всяк.	Makuasioista ei voi kiistellä.
 столиця	pääkaupunki
 безкоштовно	ilmaiseksi, maksutta
-камінь	kivi
+неправильна форма	epäsäännöllinen muoto
 платформа	tasanne
+штучне озеро	tekojärvi
 гігантський	jättimäinen
+виконувати функцію	toimia jonakin, hoitaa tehtävää	I konj.: виконую, виконують
 жук-сонечко	leppäkerttu
+ручки кошика	korin kahvat
+кошик для покупок	ostoskori
 сміливий	rohkea
+талановиті люди	lahjakkaat ihmiset
 перевернути на бік	kääntää kyljelleen	myös: перевертати на бік
+кущі	pensaat
 суміш	sekoitus, seos
 мультик	piirretty
 торговий центр	kauppakeskus
+гармонія з природою	sopusointu luonnon kanssa
 історичний	historiallinen
 акваріум	akvaario	gen. акваріума
 розташований	sijaitseva
 квадратний метр	neliömetri
 незвичний	epätavallinen
-ванна	kylpyamme
 споруда	rakennelma, rakennus
 скляний	lasinen
-у будь-якому місці	missä tahansa
-здається	näyttää siltä
-під землею	maan alla
-головне	tärkeintä
-овочі	vihannekset
-у формі	jonkin muotoinen	+ genetiivi
-гори	vuoret
-рот із зубами	hampaallinen suu
-поняття краси	käsitys kauneudesta, kauneuskäsitys
-покупки	ostokset
-неправильна форма	epäsäännöllinen muoto
-штучне озеро	tekojärvi
-виконувати функцію	toimia jonakin, hoitaa tehtävää	I konj.: виконую, виконують
-ручки кошика	korin kahvat
-кошик для покупок	ostoskori
-талановиті люди	lahjakkaat ihmiset
-кущі	pensaat
-гармонія з природою	sopusointu luonnon kanssa
 приватність	yksityisyys
 радіостудія	radiostudio
 віднедавна	hiljattain, viime aikoina
@@ -610,6 +610,7 @@
 
 @L6B	6 · Työkirja 20 · Joulupukki Rovaniemellä
 зараз	nyt
+Поїдемо і ми!	Lähdetään mekin!
 знайти	löytää
 сюди	tänne
 чути	kuulla
@@ -617,6 +618,7 @@
 отримати	saada
 хвилина	minuutti
 дружина	vaimo
+… років тому	… vuotta sitten	100 років тому
 частина	osa
 головний	pää-, tärkein	Головна пошта = pääposti
 фільм	elokuva
@@ -646,7 +648,9 @@
 зазвичай	tavallisesti
 природа	luonto
 небезпека	vaara
+з усього світу	kaikkialta maailmasta
 журнал	aikakauslehti	столик для журналів
+зустрічати гостей	ottaa vieraita vastaan
 отож	siis
 секретний	salainen
 спеціальний	erityinen
@@ -659,8 +663,11 @@
 свічка	kynttilä
 статуя	patsas
 відіслати	lähettää	відішлють
+тістечка	leivokset
 виставка	näyttely
+покататися на поїзді	ajella junalla
 пригощати	tarjota (vieraalle)
+прикраси	koristeet
 взимку	talvella
 підземний	maanalainen
 галерея	galleria
@@ -668,13 +675,6 @@
 нечемний	tottelematon
 штамп	leima
 заховатися	piiloutua
-Поїдемо і ми!	Lähdetään mekin!
-… років тому	… vuotta sitten	100 років тому
-з усього світу	kaikkialta maailmasta
-зустрічати гостей	ottaa vieraita vastaan
-тістечка	leivokset
-покататися на поїзді	ajella junalla
-прикраси	koristeet
 Полярне коло	napapiiri
 парта	pulpetti
 імбирні пряники	piparkakut
@@ -688,6 +688,7 @@
 збиратися	kokoontua; aikoa	I konj.: збираюся, збираються
 виходити	antaa jonnekin (esim. parveke antaa pihalle)	II konj.: виходжу, виходять; виходити на + akk.
 власний	oma
+номер (у готелі)	hotellihuone	gen. номера
 відпочинок	lepo, loma	gen. відпочинку
 відвідати	vierailla, käydä	I konj.; perf.
 ліфт	hissi	gen. ліфта
@@ -704,9 +705,11 @@
 додатковий	lisä-, ylimääräinen
 гарантувати	taata	I konj.: гарантую, гарантують
 оголошення	ilmoitus
+електрика	sähkö
 оплата	maksu
 романтично	romanttisesti, romanttista
 проживання	asuminen, majoitus
+здавати квартиру	vuokrata asunto (vuokralle antaa)	I konj.: здаю, здають
 комплекс	kompleksi, keskus	gen. комплексу
 купатися	uida, kylpeä	I konj.: купаюся, купаються
 масаж	hieronta	gen. масажу
@@ -715,9 +718,6 @@
 орендувати	vuokrata (vuokralle ottaa)	I konj.: орендую, орендують
 номер люкс	sviitti
 опалення	lämmitys
-номер (у готелі)	hotellihuone	gen. номера
-електрика	sähkö
-здавати квартиру	vuokrata asunto (vuokralle antaa)	I konj.: здаю, здають
 кабельне телебачення	kaapelitelevisio
 комунальні послуги	asumiskulut (vesi, sähkö, lämpö)	vain monikko tässä merkityksessä
 аквапарк	vesipuisto	lok. в аквапарку; gen. аквапарку
@@ -732,6 +732,7 @@
 
 @L8	Урок 8.1–8.3 · kuukaudet, järjestysluvut, kaupat, voitot, lahjat
 вже
+День матері	äitienpäivä
 лише
 рік
 під
@@ -803,6 +804,7 @@
 квітка
 тварина
 число
+Яке сьогодні число?
 пісня
 спорт
 перемогти
@@ -819,6 +821,7 @@
 більший	suurempi	великий → більший
 книжка
 перемога	voitto
+День Перемоги	voitonpäivä
 брати участь	osallistua	(у чому) беру, беруть участь
 шкіра	nahka; iho
 чоловічий одяг	miestenvaatteet
@@ -836,12 +839,14 @@
 рости
 недалеко	lähellä, ei kaukana	недалеко від (+ gen.)
 художник
+державне свято	valtiollinen juhlapäivä
 корона	kruunu
 актриса
 залізний	rautainen
 міцний	vahva, kestävä
 рахувати	laskea	рахую, рахують
 сьомий
+преса	lehdet, lehtipiste	kaupan nimenä
 конкурс	kilpailu (esim. laulukilpailu)	gen. конкурсу
 термін	määräaika; termi	gen. терміну
 сімейний	perhe-	сімейне свято
@@ -860,6 +865,7 @@
 десятий
 каса
 святкувати
+меблі
 медаль	mitali	fem.; instr. медаллю
 лекція	luento
 рушник
@@ -873,6 +879,7 @@
 канікули
 перемагати	voittaa	перемагаю, перемагають
 літній
+День незалежності	itsenäisyyspäivä	Ukrainassa 24. elokuuta
 блокнот	muistivihko	gen. блокнота
 срібний	hopeinen	срібна медаль = hopeamitali
 аудиторія	luentosali
@@ -884,6 +891,7 @@
 взимку
 троянда	ruusu
 плавання	uinti
+День Конституції України	Ukrainan perustuslain päivä	28. kesäkuuta
 простирадло
 спортсмен	urheilija (mies)	fem. спортсменка
 дванадцятий
@@ -892,17 +900,9 @@
 Великдень
 сталевий	teräksinen
 співак	laulaja (mies)	gen. співака
-меблі
+День Святої Трійці	helluntai	sanatarkasti Pyhän Kolminaisuuden päivä
 пейзаж	maisema	gen. пейзажу
 скляний
-День матері	äitienpäivä
-Яке сьогодні число?
-День Перемоги	voitonpäivä
-державне свято	valtiollinen juhlapäivä
-преса	lehdet, lehtipiste	kaupan nimenä
-День незалежності	itsenäisyyspäivä	Ukrainassa 24. elokuuta
-День Конституції України	Ukrainan perustuslain päivä	28. kesäkuuta
-День Святої Трійці	helluntai	sanatarkasti Pyhän Kolminaisuuden päivä
 дев'ятий	yhdeksäs	дев'ята, дев'яте
 бронзовий	pronssinen	бронзова медаль = pronssimitali
 посісти місце	sijoittua (sijalle)	посів/посіла перше місце
@@ -956,6 +956,7 @@
 
 @L9	Урок 8.4–8.5 · 13.11 (päivämäärät, juhlapyhät, «Веселих свят!»)
 коли
+День матері
 ходити
 хлопець
 приходити
@@ -964,6 +965,7 @@
 вчора
 Новий рік	uusivuosi	першого січня
 Старий Новий рік	vanha uusivuosi	14. tammikuuta (juliaaninen kalenteri)
+дівчата	tytöt	mon. sanasta дівчина
 перший
 вірити
 вода
@@ -974,6 +976,7 @@
 ім'я
 вранці
 вночі
+через десять днів	kymmenen päivän päästä	через + akk.
 погода
 їздити
 сир
@@ -987,12 +990,16 @@
 нести
 свято
 подарунок
+Веселих свят!	Hyvää juhlaa! Hyviä pyhiä!	gen. mon. (toivotus)
 Чистий четвер	kiirastorstai	sanatarkasti "puhdas torstai"
 чистий
 гість
 взуття
 річка
 число
+Яке сьогодні число?
+Яке число було вчора?	Monesko päivä oli eilen?
+Яке число буде завтра?	Monesko päivä on huomenna?
 сонячний
 прибирати
 лягати спати	mennä nukkumaan	лягаю, лягають
@@ -1003,6 +1010,7 @@
 дарувати
 США	Yhdysvallat	ei taivu
 кидати	heittää	кидаю, кидають
+День Перемоги
 Польща	Puola
 збирати
 зазвичай
@@ -1013,13 +1021,17 @@
 продукт	ruoka-aine, tuote	gen. продукту
 Китай	Kiina
 ангел	enkeli	gen. ангела
+День праці	vapunpäivä, työn päivä	1. toukokuuta
 Франція	Ranska
 ловити	ottaa kiinni, pyydystää	ловлю, ловлять
 стрибати	hypätä	стрибаю, стрибають; стрибати через вогнище
 класти
+державне свято
 монета	kolikko
 Німеччина	Saksa
 Міжнародний жіночий день
+Міжнародний день боротьби за права жінок	kansainvälinen naisten oikeuksien päivä	8. maaliskuuta (uusi nimi)
+національне свято	kansallispäivä
 держава	valtio
 розказувати	kertoa	розказую, розказують
 Японія	Japani
@@ -1030,20 +1042,25 @@
 палиця	keppi
 народний
 святкувати
+Зелені свята	helluntai ("vihreät pyhät")	mon.
 посуд
 Австралія	Australia
 фея	keiju
 зерно	jyvä(t)	(одн.)
 романтичний
 вугілля	hiili	(одн.)
+День захисника України	Ukrainan puolustajien päivä	1. lokakuuta
+День Святого Івана	juhannus (Pyhän Johanneksen päivä)	7. heinäkuuta (vanha kalenteri)
 кошик
 мандарин	mandariini	gen. мандарина
 осел	aasi	gen. осла
 релігійний
+День незалежності
 вогнище	nuotio, kokko
 слухняний	tottelevainen, kiltti
 ялинка
 Святвечір	jouluaatto	gen. Святвечора
+День Конституції України
 паска
 шинка
 Щедрий вечір	loppiaisaatto (Antelias ilta)	gen. Щедрого вечора; 18.1.
@@ -1053,26 +1070,9 @@
 Великдень
 єдність	yhtenäisyys	День німецької єдності
 навесні
+День Святої Трійці
 різкий	terävä, jyrkkä
 шуба	turkki
-День матері
-дівчата	tytöt	mon. sanasta дівчина
-через десять днів	kymmenen päivän päästä	через + akk.
-Веселих свят!	Hyvää juhlaa! Hyviä pyhiä!	gen. mon. (toivotus)
-Яке сьогодні число?
-Яке число було вчора?	Monesko päivä oli eilen?
-Яке число буде завтра?	Monesko päivä on huomenna?
-День Перемоги
-День праці	vapunpäivä, työn päivä	1. toukokuuta
-державне свято
-Міжнародний день боротьби за права жінок	kansainvälinen naisten oikeuksien päivä	8. maaliskuuta (uusi nimi)
-національне свято	kansallispäivä
-Зелені свята	helluntai ("vihreät pyhät")	mon.
-День захисника України	Ukrainan puolustajien päivä	1. lokakuuta
-День Святого Івана	juhannus (Pyhän Johanneksen päivä)	7. heinäkuuta (vanha kalenteri)
-День незалежності
-День Конституції України
-День Святої Трійці
 писанка
 День солідарності трударів
 Івана Купала	juhannusjuhla (Ivan Kupala)	tulet, seppeleet, hyppy nuotion yli
@@ -1094,6 +1094,7 @@
 час
 іти
 ходити
+кажуть
 шукати
 друг
 рука
@@ -1115,6 +1116,7 @@
 справді
 гроші
 другий
+дівчата
 будинок
 перший
 дорога
@@ -1141,6 +1143,7 @@
 вранці
 ввечері
 вночі
+через десять днів
 бабуся
 хліб
 молоко
@@ -1180,6 +1183,7 @@
 бажати
 нести
 свято
+Веселих свят!
 Чистий четвер
 чистий
 дерево
@@ -1193,6 +1197,9 @@
 квітка
 річка
 число
+Яке сьогодні число?
+Яке число було вчора?
+Яке число буде завтра?
 пісня
 сонячний
 прибирати
@@ -1200,6 +1207,7 @@
 поверх
 ковбаса
 ж	taas, puolestaan (korostava partikkeli)	Дівчата ж … не ходять.
+немає
 пара
 вітати
 дата
@@ -1211,18 +1219,23 @@
 небезпечно
 Різдво
 пишатися	olla ylpeä (+ instr.)
+йти в гості	mennä kylään	в гості = kylään, в гостях = kylässä
 хата
 іграшка
 продукт
 квіти	kukat
+День праці
 ловити
 шостий
 стрибати
 класти
+державне свято
 сьомий
 темно	pimeää
 жіночий
 Міжнародний жіночий день
+Міжнародний день боротьби за права жінок
+національне свято
 цікавитися
 птах
 солодкий	makea
@@ -1233,14 +1246,20 @@
 народний
 десятий
 святкувати
+Зелені свята
 зерно
 романтичний
+День захисника України
+День Святого Івана
 кошик
 лимон
 релігійний
+День незалежності
+День Незалежності Фінляндії	Suomen itsenäisyyspäivä
 вогнище
 календар
 Святвечір
+День Конституції України
 паска
 шинка
 святковий	juhla-, juhlava	святкова Літургія
@@ -1251,25 +1270,6 @@
 іменини
 Великдень
 навесні
-кажуть
-дівчата
-через десять днів
-Веселих свят!
-Яке сьогодні число?
-Яке число було вчора?
-Яке число буде завтра?
-немає
-йти в гості	mennä kylään	в гості = kylään, в гостях = kylässä
-День праці
-державне свято
-Міжнародний день боротьби за права жінок
-національне свято
-Зелені свята
-День захисника України
-День Святого Івана
-День незалежності
-День Незалежності Фінляндії	Suomen itsenäisyyspäivä
-День Конституції України
 День Святої Трійці
 писанка
 Івана Купала
@@ -1303,6 +1303,7 @@
 треба
 піти
 лише
+вибачте
 працювати
 потрібно
 потім
@@ -1311,19 +1312,25 @@
 приходити додому	tulla kotiin	приходжу додому
 перший
 ніч
+о другій ночі	kello kaksi yöllä
 ранок
 вечір
 година
 хвилина
 тиждень
+день тижня	viikonpäivä
 піти раніше	lähteä aikaisemmin
 раніше
 трохи далеко	vähän kaukana
 нарешті
+готувати вечерю	laittaa illallista
 обід
+новини	uutiset
 половина
 лист
+Чекаю на твій новий лист.	Odotan uutta kirjettäsi.
 спочатку
+Твоя подруга	Ystäväsi (nainen)	m.: Твій друг
 пізно
 рано
 вранці
@@ -1332,6 +1339,7 @@
 десять
 вчитися
 третій
+третя година дня	kello kolme iltapäivällä
 п'ятнадцять
 двадцять
 тридцять
@@ -1351,42 +1359,63 @@
 вставати
 народитися
 танцювати
-вибачте
+Котра година?	Paljonko kello on?	vastaus: järjestysluku feminiinissä, esim. третя (година)
+Котра зараз година?	Paljonko kello nyt on?
 звичайний день	tavallinen päivä
 подорож
 продавець
+працювати продавцем	olla töissä myyjänä	працювати + instr.
 одягатися
 прибирати
 лягати спати
+Вибач, мушу вже лягати спати.	Anteeksi, minun pitää jo mennä nukkumaan.
+мені треба	minun täytyy, minun pitää
+Ти питаєш мене про…	Kysyt minulta…
 об	о-preposition muoto vokaalin edellä	об одинадцятій, об осьмій
 поруч із	vieressä, lähellä	поруч із магазином
+йти на роботу	mennä töihin	іду на роботу
+починати роботу	aloittaa työt
+закінчувати роботу	lopettaa työt
 Усе добре!	Kaikki hyvin!
 на жаль
 послухати	kuunnella (perf.)	Послухайте! = Kuunnelkaa!
+правило	sääntö
 вечірка
 перш за все	ensimmäiseksi, ennen kaikkea
-правило	sääntö
+приймати душ	käydä suihkussa	приймаю душ
+читати книжку	lukea kirjaa
 зазвичай
 дивитися телевізор	katsoa televisiota	дивлюся
+відчинено	avoinna, auki (kyltti)
 чоловічий одяг
 щодня
 повернення	paluu
 концерт
 годинник
 робочий день	työpäivä
+робити домашнє завдання	tehdä läksyjä
 шостий
 рівно	tasan	рівно третя = tasan kolme
 сьомий
+двадцять хвилин на сьому	kaksikymmentä yli kuusi (6.20)
+о сьомій тридцять	kello 7.30 (mihin aikaan)
+о сьомій ранку	kello seitsemän aamulla
 увечері	illalla
 текст	teksti
 прогулянка	kävely(retki)
 вдень	päivällä
 восьмий
+пів на восьму	puoli kahdeksan (7.30)	пів на + akk., seuraava tunti
+о восьмій вечора	kello kahdeksan illalla
+зачинено	suljettu (kyltti)
+О котрій годині?	Mihin aikaan? Monelta?	vastaus: о + lokatiivi, esim. о третій
 бутерброд
 десятий
+за десять десята	kymmentä vaille kymmenen (9.50)	за + minuutit + seuraava tunti
 чистити зуби	harjata hampaat	чищу, чистиш
 лекція
 чверть	neljännes, vartti	чверть на дванадцяту = varttia yli 11
+вчити українську мову	opiskella ukrainaa
 опівночі	keskiyöllä
 екскурсія	opastettu kierros, retki
 ярмарок	markkinat
@@ -1398,23 +1427,9 @@
 дванадцятий
 перукарня	kampaamo, parturi
 електронний лист	sähköposti(viesti)
+писати електронні листи	kirjoittaa sähköposteja
 сувенір
 перекладати	kääntää (kieltä)
-приймати душ	käydä suihkussa	приймаю душ
-о другій ночі	kello kaksi yöllä
-день тижня	viikonpäivä
-Котра година?	Paljonko kello on?	vastaus: järjestysluku feminiinissä, esim. третя (година)
-Котра зараз година?	Paljonko kello nyt on?
-мені треба	minun täytyy, minun pitää
-відчинено	avoinna, auki (kyltti)
-двадцять хвилин на сьому	kaksikymmentä yli kuusi (6.20)
-о сьомій тридцять	kello 7.30 (mihin aikaan)
-о сьомій ранку	kello seitsemän aamulla
-пів на восьму	puoli kahdeksan (7.30)	пів на + akk., seuraava tunti
-о восьмій вечора	kello kahdeksan illalla
-зачинено	suljettu (kyltti)
-О котрій годині?	Mihin aikaan? Monelta?	vastaus: о + lokatiivi, esim. о третій
-за десять десята	kymmentä vaille kymmenen (9.50)	за + minuutit + seuraava tunti
 дев'ятий
 одинадцятий
 канцтовари
@@ -1425,22 +1440,7 @@
 називний відмінок
 місцевий відмінок
 вмиватися	peseytyä (kasvot)	вмиваюся
-готувати вечерю	laittaa illallista
-йти на роботу	mennä töihin	іду на роботу
-починати роботу	aloittaa työt
-закінчувати роботу	lopettaa työt
-читати книжку	lukea kirjaa
-писати електронні листи	kirjoittaa sähköposteja
-робити домашнє завдання	tehdä läksyjä
-вчити українську мову	opiskella ukrainaa
-працювати продавцем	olla töissä myyjänä	працювати + instr.
-новини	uutiset
 мюслі
-Ти питаєш мене про…	Kysyt minulta…
-Вибач, мушу вже лягати спати.	Anteeksi, minun pitää jo mennä nukkumaan.
-Чекаю на твій новий лист.	Odotan uutta kirjettäsi.
-Твоя подруга	Ystäväsi (nainen)	m.: Твій друг
-третя година дня	kello kolme iltapäivällä
 ватра	nuotio (länsiukr.)
 
 @L11	Урок 9.1–9.2 · 9.12 · Щасливої дороги! (kulkuneuvot, іти/їхати, Куди? Де? Звідки?)
@@ -1453,6 +1453,7 @@
 стояти
 вдома
 додому
+Я збираюся…	Aion…
 швидко
 звідки
 тому що
@@ -1460,7 +1461,9 @@
 дешевий
 далеко
 близько
+Радий тебе чути!	Kiva kuulla sinusta!	nainen: Рада
 Як часто?	Kuinka usein?
+До зустрічі!
 зустрітися
 цікаво
 цікавий
@@ -1480,9 +1483,15 @@
 повільний
 центр
 зручний
+Мені подобається…
+з дому	kotoa
+Чим ви подорожуєте?	Millä matkustatte?	kulkuneuvo instrumentaalissa
+Алло!	Haloo! (puhelimessa)
 корабель
+Мені хочеться…	Minua huvittaa, haluaisin…
 США
 небезпечний
+Щасливої дороги!	Hyvää matkaa!
 Польща
 концерт
 Китай
@@ -1502,28 +1511,19 @@
 Австралія
 романтичний
 комфортно	mukavasti
+униз по сходах	portaita alas
 дешево
 Взаємно!	Samoin!
 Швейцарія	Sveitsi
-Щасливої дороги!	Hyvää matkaa!
-Чим ви подорожуєте?	Millä matkustatte?	kulkuneuvo instrumentaalissa
+угору по сходах	portaita ylös
 тролейбус
 маршрутка
 комфортний	mukava (varustelu)
 захопливий	jännittävä, kiehtova
-з дому	kotoa
 Оперний театр	oopperatalo
-Алло!	Haloo! (puhelimessa)
-Радий тебе чути!	Kiva kuulla sinusta!	nainen: Рада
-До зустрічі!
-Мені подобається…
-Мені хочеться…	Minua huvittaa, haluaisin…
-Я збираюся…	Aion…
 пам'ятник	muistomerkki, patsas
 проспект	puistokatu, bulevardi
 кам'яний лев	kivileijona
-униз по сходах	portaita alas
-угору по сходах	portaita ylös
 
 @OHJ	Tehtävänannot ja kirjan rakenne
 Напишіть…	Kirjoittakaa…	inf. написати
@@ -2803,11 +2803,21 @@
 
 @DUO	Duolingo-kurssin muut sanat
 ще не	ei vielä	я ще не знаю = en vielä tiedä
+нічого	ei mitään	kaksoiskielto: я нічого не знаю; myös: ei se mitään
+дякую	kiitos	verbi дякувати + datiivi
+англійська	englanti (kieli)	= англійська мова; говорити англійською
+онука	lapsenlapsi (tyttö)	myös онучка
 дуже приємно	hauska tutustua
+мені теж	samoin, minullekin	vastaus: Дуже приємно! – Мені теж.
+у мене є	minulla on	у тебе є = sinulla on; у вас є = teillä on
+немає	ei ole	+ genetiivi: немає часу
+у мене немає	minulla ei ole	+ genetiivi: у мене немає часу
+так собі	niin ja näin
 рок	rock(musiikki)
 корабель	laiva	gen. корабля
 надто	liian
 вечірка	juhlat, bileet
+пізніше	myöhemmin
 захід	länsi; tilaisuus	на заході = lännessä
 дух	henki
 обидва	molemmat	fem. обидві
@@ -2835,6 +2845,7 @@
 радіо	radio	ei taivu
 рейс	lento, vuoro
 табір	leiri	gen. табору
+досвід роботи	työkokemus
 канал	kanava
 північ	pohjoinen; keskiyö	на півночі = pohjoisessa; fem., gen. півночі
 режисер	ohjaaja
@@ -2858,12 +2869,17 @@
 цирк	sirkus	у цирку = sirkuksessa
 слон	norsu
 шостий	kuudes
+окуляри	silmälasit	vain monikko
 студія	studio
 нудно	tylsää	мені нудно = minulla on tylsää
 художник	taiteilija, taidemaalari
 файл	tiedosto
 сумно	surullista	мені сумно = minulla on surullinen olo
 технологія	teknologia
+де-небудь	missä tahansa, missään	kysymyksissä: missään
+куди-небудь	minne tahansa, mihinkään
+хто-небудь	kuka tahansa, kukaan	kysymyksissä: kukaan
+що-небудь	mitä tahansa, mitään	kysymyksissä: mitään
 гравець	pelaaja	gen. гравця
 актриса	näyttelijä (nainen)	myös акторка
 дружба	ystävyys
@@ -2874,6 +2890,8 @@
 сьомий	seitsemäs
 мода	muoti
 призначити	määrätä, sopia (ajasta), nimittää	imperf. призначати
+збори	kokous	vain monikko
+туфлі	kengät (avokkaat)	monikko; yks. туфля
 схід	itä	на сході = idässä; gen. сходу
 передзвонити	soittaa takaisin	imperf. передзвонювати
 персонал	henkilökunta
@@ -2898,6 +2916,7 @@
 блискавка	salama; vetoketju
 журналіст	toimittaja (mies)
 хобі	harrastus	neutri; ei taivu
+вуса	viikset	yl. monikkona
 релігія	uskonto
 борода	parta
 підліток	teini, nuori	gen. підлітка
@@ -2928,6 +2947,7 @@
 візит	vierailu, käynti
 популярний	suosittu
 українська	ukraina (kieli)	= українська мова; говорити українською
+чоботи	saappaat	monikko; yks. чобіт
 вагон	(junan) vaunu
 шахи	shakki	vain monikko
 психолог	psykologi
@@ -2946,6 +2966,7 @@
 поет	runoilija
 банджо	banjo	ei taivu
 офіціант	tarjoilija (mies)
+за професією	ammatiltaan
 резюме	ansioluettelo, CV	neutri; ei taivu
 стадіон	stadion
 турист	turisti
@@ -2958,7 +2979,6 @@
 незалежність	itsenäisyys	fem.
 дешево	halvalla, halpaa
 баскетбол	koripallo
-збори	kokous	vain monikko
 спідниця	hame
 безробітний	työtön
 купе	makuuvaunun hytti	neutri; ei taivu
@@ -2986,11 +3006,13 @@
 щоранку	joka aamu
 презентація	esitys, esittely
 урядовий	hallituksen, hallitus-
+класика	klassikko, klassikot
 довідка	neuvonta, info(piste); todistus
 дванадцятий	kahdestoista
 племінник	veljenpoika, sisarenpoika
 проїзд	matkalippu, kyyti(maksu)	оплатити проїзд = maksaa matka
 алея	puistokatu, kuja
+кросівки	lenkkarit	monikko; yks. кросівка
 хокей	jääkiekko
 читач	lukija
 восени	syksyllä
@@ -3027,28 +3049,6 @@
 страйкувати	lakkoilla	страйкую, страйкуєш
 обміняти	vaihtaa (rahaa)	imperf. обмінювати
 медитація	meditaatio
-нічого	ei mitään	kaksoiskielto: я нічого не знаю; myös: ei se mitään
-дякую	kiitos	verbi дякувати + datiivi
-англійська	englanti (kieli)	= англійська мова; говорити англійською
-онука	lapsenlapsi (tyttö)	myös онучка
-мені теж	samoin, minullekin	vastaus: Дуже приємно! – Мені теж.
-у мене є	minulla on	у тебе є = sinulla on; у вас є = teillä on
-немає	ei ole	+ genetiivi: немає часу
-у мене немає	minulla ei ole	+ genetiivi: у мене немає часу
-так собі	niin ja näin
-пізніше	myöhemmin
-досвід роботи	työkokemus
-окуляри	silmälasit	vain monikko
-де-небудь	missä tahansa, missään	kysymyksissä: missään
-куди-небудь	minne tahansa, mihinkään
-хто-небудь	kuka tahansa, kukaan	kysymyksissä: kukaan
-що-небудь	mitä tahansa, mitään	kysymyksissä: mitään
-туфлі	kengät (avokkaat)	monikko; yks. туфля
-вуса	viikset	yl. monikkona
-чоботи	saappaat	monikko; yks. чобіт
-за професією	ammatiltaan
-класика	klassikko, klassikot
-кросівки	lenkkarit	monikko; yks. кросівка
 ідеаліст	idealisti
 імейл	sähköposti(viesti)	myös е-мейл; virallisemmin електронна пошта
 інтерв'ю	haastattelu	neutri; ei taivu
@@ -3104,9 +3104,12 @@
 
 @S6	Kirjan sanasto, luku 6: ruoka ja juhlat (kertaus)	off
 познайомитися з	tutustua johonkin	+ instrumentaali
+Свят-вечір	jouluaatto
+меню	ruokalista	ei taivu
 Я б хотів…	Haluaisin…	nainen: Я б хотіла…
 душа	sielu
 святий	pyhä
+Почекай хвилинку!	Odota hetki!
 мрія	unelma
 зірка	tähti
 небезпечний	vaarallinen
@@ -3131,6 +3134,7 @@
 святкувати	juhlia
 чистити	kuoria, puhdistaa	чищу, чистять
 несподівано	yllättäen
+Хто пізно приходить, той сам собі шкодить.	Joka myöhään tulee, se itseään vahingoittaa.	sananlasku
 канікули	loma (koulu-)	vain monikko
 захоплюватися	olla innostunut jostakin	+ instrumentaali
 кориця	kaneli
@@ -3138,6 +3142,7 @@
 додавати	lisätä
 алергія на	allergia jollekin	+ akkusatiivi
 закуска	alkupala
+Христос народився! – Славімо Його!	Kristus on syntynyt! – Ylistäkäämme häntä!	joulutervehdys
 сіно	heinä
 паска	pääsiäisleipä
 шинка	kinkku
@@ -3145,16 +3150,11 @@
 гамбургер	hampurilainen
 яблучний пиріг	omenapiirakka
 Великдень	pääsiäinen	gen. Великодня
+Христос воскрес! – Воістину воскрес!	Kristus nousi kuolleista! – Totisesti nousi!	pääsiäistervehdys
 горох	herneet
 макарони	pasta	monikko
 варення	hillo
 дієта	dieetti, ruokavalio
-Свят-вечір	jouluaatto
-меню	ruokalista	ei taivu
-Почекай хвилинку!	Odota hetki!
-Хто пізно приходить, той сам собі шкодить.	Joka myöhään tulee, se itseään vahingoittaa.	sananlasku
-Христос народився! – Славімо Його!	Kristus on syntynyt! – Ylistäkäämme häntä!	joulutervehdys
-Христос воскрес! – Воістину воскрес!	Kristus nousi kuolleista! – Totisesti nousi!	pääsiäistervehdys
 сідати на дієту	aloittaa dieetti
 борошно	jauhot	vain yksikössä
 буряк	punajuuri
